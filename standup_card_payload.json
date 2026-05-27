@@ -1,0 +1,1771 @@
+{
+  "type": "message",
+  "attachments": [
+    {
+      "contentType": "application/vnd.microsoft.card.adaptive",
+      "contentUrl": null,
+      "content": {
+        "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+        "type": "AdaptiveCard",
+        "version": "1.5",
+        "body": [
+          {
+            "type": "Container",
+            "style": "emphasis",
+            "items": [
+              {
+                "type": "ColumnSet",
+                "columns": [
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Asset Monitoring \u2014 Daily Standup",
+                        "wrap": true,
+                        "weight": "bolder",
+                        "size": "medium"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "AM Sprint 32  \u00b7  May 27, 2026  \u00b7  9:30 AM ET",
+                        "wrap": true,
+                        "size": "small",
+                        "isSubtle": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Column",
+                    "width": "auto",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "\ud83c\udfc3 Sprint 32",
+                        "wrap": true,
+                        "weight": "bolder",
+                        "size": "small",
+                        "horizontalAlignment": "right"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "bleed": true
+          },
+          {
+            "type": "ColumnSet",
+            "spacing": "medium",
+            "columns": [
+              {
+                "type": "Column",
+                "width": 1,
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "31",
+                    "wrap": true,
+                    "weight": "bolder",
+                    "size": "extraLarge",
+                    "horizontalAlignment": "center"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "TOTAL",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "horizontalAlignment": "center"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": 1,
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "23%",
+                    "wrap": true,
+                    "weight": "bolder",
+                    "size": "extraLarge",
+                    "color": "attention",
+                    "horizontalAlignment": "center"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "BURNDOWN",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "horizontalAlignment": "center"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "\u26a0 Behind (est 46%)",
+                    "wrap": true,
+                    "size": "small",
+                    "color": "attention",
+                    "horizontalAlignment": "center"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": 1,
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "7",
+                    "wrap": true,
+                    "weight": "bolder",
+                    "size": "extraLarge",
+                    "color": "attention",
+                    "horizontalAlignment": "center"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "FLAGGED",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "horizontalAlignment": "center"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": 1,
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "No",
+                    "wrap": true,
+                    "weight": "bolder",
+                    "size": "extraLarge",
+                    "color": "attention",
+                    "horizontalAlignment": "center"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "ON TRACK",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "horizontalAlignment": "center"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "Separator"
+          },
+          {
+            "type": "ColumnSet",
+            "spacing": "medium",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "INSIGHTS",
+                    "wrap": true,
+                    "weight": "bolder"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "5",
+                    "wrap": true,
+                    "weight": "bolder",
+                    "color": "accent"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "attention",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "Postgres Upgrade Due Tomorrow \u2014 AM-3850 Not Started",
+                "wrap": true,
+                "weight": "bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "voyage-zonedb staging & prod PostgreSQL upgrade is due May 28 (Jira). Philip needs to run a staging red-green deployment today to assess timing before scheduling prod (after 9 PM ET). AWS will auto-upgrade June 14 if not done. Requires action today. [AM-3850, Fathom, Jira]",
+                "wrap": true
+              }
+            ],
+            "spacing": "small"
+          },
+          {
+            "type": "Container",
+            "style": "attention",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "AM-3572 Stuck in Code Review 15 Days \u2014 2 Active Blockers",
+                "wrap": true,
+                "weight": "bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "PUT /thresholdTemplates/{id}/tags (Philip) has been in code review since May 12. Two reviewers have active request-changes open. Philip said in standup he's addressed the feedback and needs re-review to unblock testing. [AM-3572, Fathom]",
+                "wrap": true
+              }
+            ],
+            "spacing": "small"
+          },
+          {
+            "type": "Container",
+            "style": "warning",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "8 Tickets Gated on Blocked SSIP Release",
+                "wrap": true,
+                "weight": "bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "Next SSIP release blocked: test plan not approved by Emily (tools team); clarification from Esteban expected today. Jenni's 5 RFD tickets + AM-3872 (Gonzalo) + AM-3750 (Sean) + AM-3580 (Done) all in this release chain. Philip flagged Thursday deadline in Teams. [Fathom, Teams]",
+                "wrap": true
+              }
+            ],
+            "spacing": "small"
+          },
+          {
+            "type": "Container",
+            "style": "warning",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "AM-3884 Missed Planned Prod Deploy \u2014 Blocks 3 Cluster Alarm Tickets",
+                "wrap": true,
+                "weight": "bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "Ace planned to deploy AM-3884 (ThresholdType seed row + cluster columns) to prod on May 26. It remains IN CODE REVIEW (5d). Directly blocks AM-3887 (data warehouse), AM-3888 (threshold template API), and AM-3889 (cluster detection module) \u2014 all Selected for Development. [AM-3884, Fathom, Jira]",
+                "wrap": true
+              }
+            ],
+            "spacing": "small"
+          },
+          {
+            "type": "Container",
+            "style": "accent",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "Burndown 23% vs 46% Expected \u2014 But 7 RFD Tickets Offset Gap",
+                "wrap": true,
+                "weight": "bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "By Done/Closed count, sprint is behind pace (6 of 13 days elapsed). However, 7 tickets are in Ready For Deployment (code-complete). If the SSIP release ships this week, effective completion reaches ~45%, roughly on pace. [Jira]",
+                "wrap": true
+              }
+            ],
+            "spacing": "small"
+          },
+          {
+            "type": "Separator"
+          },
+          {
+            "type": "ColumnSet",
+            "spacing": "medium",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "TEAM UPDATES",
+                    "wrap": true,
+                    "weight": "bolder"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "7",
+                    "wrap": true,
+                    "weight": "bolder",
+                    "color": "accent"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ShowCard",
+                "title": "Caviness, Philip  \u2014  3 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3572",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**[AssetsAPI] PUT /thresholdTemplates/{id}/tags**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN CODE REVIEW \u00b7 15d",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "In code review since May 12 \u2014 the longest-stalled ticket this sprint. Philip confirmed 2 active reviewer blockers in standup; he's addressed the feedback and needs the team to re-review today to unblock testing. An RLM test ticket is ready once this merges.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira, Fathom",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3571",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**[AssetsAPI] PUT /thresholdTemplates/{id}/notificationRecipients**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "In Progress \u00b7 6d",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Back in progress after a lost branch set Philip back a couple hours on May 22. Near completion \u2014 may be ready for code review today depending on how AM-3572 testing proceeds.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3850",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**PostgreSQL Minor Version Upgrade staging & prod voyage-zonedb**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Selected for Dev \u00b7 \u2014",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "\u26a0 Due TOMORROW (May 28). Philip and Ace discussed in standup: plan is to test red-green deployment in staging today to understand timing and multi-AZ implications, then schedule prod upgrade after 9 PM ET. AWS auto-upgrades June 14 if not proactively done.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Teams, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Action.ShowCard",
+                "title": "Gayhart, Ace  \u2014  3 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3884",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**ThresholdType seed row + ThresholdTemplate cluster columns**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN CODE REVIEW \u00b7 5d",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Ace intended to deploy to prod on May 26 \u2014 ticket remains in code review today. Blocks AM-3887 (data warehouse coordination), AM-3888 (POST/GET threshold templates for cluster fields), and AM-3889 (cluster detection module in DHC), all in Selected for Development.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3885",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**Incident schema modification (nullable DeviceID + GroupID)**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "In Progress \u00b7 5d",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Active development on the Incident schema changes related to cluster alarms. AM-3884 schema migration must merge and deploy first. No PR yet. Ace also created and shared AM-3935 with the team in standup.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3685",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**Alarm Event Stream Unification: Architecture Proposal**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN CODE REVIEW \u00b7 arch review",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Architecture Board review (not a code PR). Ace presented the Alarm Event Stream Unification proposal to the Architecture Board on May 26. A decision is expected shortly. Approval unlocks the Cluster Alarms Epic (AM-3684) for refinement.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Action.ShowCard",
+                "title": "Brown, Sean  \u2014  3 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3880",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**[UI] Exported rows do not match rows in table**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN TEST \u00b7 0d",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Just moved to IN TEST today following PR merge. Test plan was reviewed and approved by Orlando (De La Mota) on May 22. Ready for QA execution now.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3935",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**Make Incident.DeviceId nullable in C# entity, model, and API ViewModels**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "In Progress \u00b7 new",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "New ticket created by Ace on May 22 and shared in standup channel on May 26. Sean picked it up and moved to In Progress. Part of the cluster incident materialization work.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Teams, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3750",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**[UI] Temperatures in Trips Table Exported CSV are double converted**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Ready For Deployment \u00b7 \u2014",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Code-complete and in Ready For Deployment. Gated on SSIP release alongside Jenni's 5 Trips tickets. No activity since May 22.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Action.ShowCard",
+                "title": "Santiago, Irving  \u2014  3 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3818",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**[AssetsAPI] GET /thresholdTemplates/{id}/notificationRecipients**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN CODE REVIEW \u00b7 ~6d",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "In code review since approximately May 21. Irving mentioned working through PR review comments across his tickets in standup. No blockers reported verbally.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3821",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**Trips - TripsGrid - When Trip Point Selected, User Cannot Change Page**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN CODE REVIEW \u00b7 ~6d",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Trips pagination bug fix in code review since approximately May 21. Irving is addressing reviewer comments. Related Cypress test work ongoing.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3806",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**Voyage Trips - TripsMap - Trip Stop Icons not Displayed**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "In Progress \u00b7 active",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Active development. Irving mentioned progress on seeding strategy for integration tests across his tickets.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Action.ShowCard",
+                "title": "Whitman, Jenni  \u2014  7 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3708 / 3800 / 3809 / 3836 / 3866",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**Voyage Trips \u2014 5 tickets Ready For Deployment**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Ready For Deployment \u00b7 waiting",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Five Voyage Trips tickets code-complete and waiting on SSIP release. Release blocked by tools team test plan approval (Esteban/Emily). Philip flagged Thursday as the deadline in Teams chat. Gonzalo confirmed the hold yesterday.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Teams, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3802",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**Voyage Trips - TripsGrid UI - Column Sort Controls**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "In Progress \u00b7 active",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Jenni is working through Cypress test fixes and PR review comments across her In Progress work. Goal is to wrap the full Voyage Trips release before sprint end.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3796",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**Voyage Trips - Random Data Stored in Trips Table**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "In Progress \u00b7 active",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Actively being developed alongside AM-3802. Jenni mentioned addressing multiple PR comments this sprint.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Action.ShowCard",
+                "title": "Somasundaram, Balakrishnan  \u2014  2 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3817",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**[AssetsAPI] GET /thresholdTemplates/{id}/tags**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN CODE REVIEW \u00b7 ~6d",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "In code review since approximately May 21. Bala also has a separate Assets API PR (for Scott and Jenni) with a failing integration test \u2014 he'll fix it or get help from Gonzalo today.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3936",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**Correction of HDL Calibration/Certification Issues in NIST Backfill**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN TEST \u00b7 active",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Strong progress: 36,708 rows successfully processed across all 3 steps in staging. Final full dry run blocked on AM-3932 staging deploy (Scott's backfill=true fix). Once deployed, Bala and Scott can complete validation before production execution.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Action.ShowCard",
+                "title": "Null, Scott  \u2014  2 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3932",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**NIST Backfill: Allow Blank Model/SKU on calibrated sensors (backfill=true)**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN TEST \u00b7 0d",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "PR reviewed and approved \u2014 Scott moved to IN TEST yesterday at 3:29 PM. Next immediate step: deploy to staging so Bala can run the full HDL dry run with 400K+ records. Directly blocks AM-3653.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Fathom, Jira",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "bleed": false,
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3653",
+                                  "wrap": false,
+                                  "weight": "bolder",
+                                  "color": "accent"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**NIST Historical Backfill: Dry-Run Validation and Live Execution**",
+                                  "wrap": true
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN TEST \u00b7 active",
+                                  "wrap": false,
+                                  "size": "small",
+                                  "isSubtle": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Blocked on AM-3932 staging deploy. Once AM-3932 is in staging and the dry run confirms success, Scott and Bala proceed to production execution of the HDL backfill.",
+                          "wrap": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira, Fathom",
+                          "wrap": true,
+                          "size": "small",
+                          "isSubtle": true
+                        }
+                      ],
+                      "spacing": "small",
+                      "separator": true
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "Separator"
+          },
+          {
+            "type": "ColumnSet",
+            "spacing": "medium",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "FLAGGED",
+                    "wrap": true,
+                    "weight": "bolder"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "7",
+                    "wrap": true,
+                    "weight": "bolder",
+                    "color": "attention"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ShowCard",
+                "title": "Show Flagged (7)",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "TextBlock",
+                      "text": "\u25cf **AM-3572** \u00b7 PUT /thresholdTemplates/{id}/tags \u00b7 IN CODE REVIEW \u00b7 15d \u00b7 2 active blockers \u00b7 Caviness, Philip",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "\u25cf **AM-3817** \u00b7 GET /thresholdTemplates/{id}/tags \u00b7 IN CODE REVIEW \u00b7 ~6d \u00b7 failing integration test on related PR \u00b7 Somasundaram, Balakrishnan",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "\u25cf **AM-3818** \u00b7 GET /thresholdTemplates/{id}/notificationRecipients \u00b7 IN CODE REVIEW \u00b7 ~6d \u00b7 no recent activity \u00b7 Santiago, Irving",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "\u25cf **AM-3821** \u00b7 Trips pagination bug \u00b7 IN CODE REVIEW \u00b7 ~6d \u00b7 no recent activity \u00b7 Santiago, Irving",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "\u25cf **AM-3884** \u00b7 ThresholdType seed + cluster columns \u00b7 IN CODE REVIEW \u00b7 5d \u00b7 missed planned May 26 prod deploy; blocks 3 tickets \u00b7 Gayhart, Ace",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "\u25cf **AM-3850** \u00b7 PostgreSQL Minor Version Upgrade staging & prod \u00b7 Selected for Dev \u00b7 NOT STARTED \u00b7 due tomorrow May 28 \u00b7 Caviness, Philip",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "\u25cf **AM-3685** \u00b7 Alarm Event Stream Architecture Proposal \u00b7 IN CODE REVIEW \u00b7 arch board review \u00b7 awaiting decision after May 26 board meeting \u00b7 Gayhart, Ace",
+                      "wrap": true
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "Separator"
+          },
+          {
+            "type": "ColumnSet",
+            "spacing": "medium",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "COMPLETED THIS SPRINT",
+                    "wrap": true,
+                    "weight": "bolder"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "7",
+                    "wrap": true,
+                    "weight": "bolder",
+                    "color": "good"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ShowCard",
+                "title": "Show Completed (7)",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "TextBlock",
+                      "text": "**Done**",
+                      "wrap": true,
+                      "weight": "bolder"
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "AM-3881 \u00b7 Gayhart, Ace \u00b7 [AssetsAPI] Update CLAUDE.md with new conventions",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "AM-3849 \u00b7 Caviness, Philip \u00b7 PostgreSQL Minor Version Upgrade voyage-zonedb-qa",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "AM-3580 \u00b7 Curbelo, Gonzalo \u00b7 [AssetsAPI] Implement audit logging for threshold templates",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "AM-2989 \u00b7 Gayhart, Ace \u00b7 Create Feature Flag for Cluster Alarms",
+                      "wrap": true
+                    },
+                    {
+                      "type": "Separator"
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "**Closed**",
+                      "wrap": true,
+                      "weight": "bolder"
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "AM-3934 \u00b7 Gayhart, Ace \u00b7 Delete 24 obsolete test groups from QA environment",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "AM-3869 \u00b7 Gayhart, Ace \u00b7 [ENREQ-8178] CVS - Front Store Removal",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "AM-3700 \u00b7 Esteban Gatjens \u00b7 [TEST ONLY] POST api/v1/assets/{assetId}/metadata test",
+                      "wrap": true
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
