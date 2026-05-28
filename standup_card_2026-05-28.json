@@ -1,0 +1,1255 @@
+{
+  "type": "message",
+  "attachments": [
+    {
+      "contentType": "application/vnd.microsoft.card.adaptive",
+      "contentUrl": null,
+      "content": {
+        "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+        "type": "AdaptiveCard",
+        "version": "1.4",
+        "body": [
+          {
+            "type": "Container",
+            "style": "accent",
+            "bleed": true,
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "Asset Monitoring \u00b7 Daily Standup",
+                "wrap": true,
+                "size": "Large",
+                "weight": "Bolder",
+                "color": "Light"
+              },
+              {
+                "type": "ColumnSet",
+                "columns": [
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "**May 28, 2026**",
+                        "wrap": true,
+                        "color": "Light"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "**AM Sprint 32**",
+                        "wrap": true,
+                        "color": "Light"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "**9:19 AM ET**",
+                        "wrap": true,
+                        "color": "Light"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TextBlock",
+            "text": "**Sprint Summary**",
+            "wrap": true,
+            "size": "Medium",
+            "weight": "Bolder",
+            "spacing": "Large",
+            "separator": true
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "Container",
+                    "style": "emphasis",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Total Tickets",
+                        "wrap": true,
+                        "size": "Small",
+                        "isSubtle": true,
+                        "weight": "Bolder"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "31",
+                        "wrap": true,
+                        "size": "ExtraLarge",
+                        "weight": "Bolder",
+                        "color": "Default"
+                      }
+                    ],
+                    "spacing": "None"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "Container",
+                    "style": "emphasis",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Burndown",
+                        "wrap": true,
+                        "size": "Small",
+                        "isSubtle": true,
+                        "weight": "Bolder"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "26%",
+                        "wrap": true,
+                        "size": "ExtraLarge",
+                        "weight": "Bolder",
+                        "color": "Attention"
+                      }
+                    ],
+                    "spacing": "None"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "Container",
+                    "style": "emphasis",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Flagged",
+                        "wrap": true,
+                        "size": "Small",
+                        "isSubtle": true,
+                        "weight": "Bolder"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "7",
+                        "wrap": true,
+                        "size": "ExtraLarge",
+                        "weight": "Bolder",
+                        "color": "Attention"
+                      }
+                    ],
+                    "spacing": "None"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "Container",
+                    "style": "emphasis",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "On Track",
+                        "wrap": true,
+                        "size": "Small",
+                        "isSubtle": true,
+                        "weight": "Bolder"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "No",
+                        "wrap": true,
+                        "size": "ExtraLarge",
+                        "weight": "Bolder",
+                        "color": "Attention"
+                      }
+                    ],
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "_Day 6 of 10 \u00b7 Expected 60% \u00b7 8 tickets in Ready For Deployment not yet counted as Done_",
+            "wrap": true,
+            "size": "Small",
+            "isSubtle": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "**Insights**   `5`",
+            "wrap": true,
+            "size": "Medium",
+            "weight": "Bolder",
+            "spacing": "Large",
+            "separator": true
+          },
+          {
+            "type": "Container",
+            "style": "warning",
+            "spacing": "Small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Sprint burndown behind pace**",
+                "wrap": true,
+                "size": "Small",
+                "weight": "Bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "26% actual burndown vs 60% expected at Day 6 of 10. However, 8 tickets are in Ready For Deployment \u2014 a single deployment event could raise completion to ~52%. No Done/Closed movement observed in the last 24 h.",
+                "wrap": true,
+                "size": "Small"
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "warning",
+            "spacing": "Small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**3 stale IN CODE REVIEW tickets (5d+ without movement)**",
+                "wrap": true,
+                "size": "Small",
+                "weight": "Bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3817 (Bala) is waiting for a peer's code to merge before it can fix integration tests. AM-3818 (Irving) needs Philip's help to run integration tests locally against TWA \u2014 Philip confirmed help yesterday. AM-3685 (Ace) is an Architecture Proposal that has been awaiting Architecture Board sign-off since May 21; outcome of the Board meeting not yet reflected in Jira.",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3817](https://smartsensebydigi.atlassian.net/browse/AM-3817) \u00b7 [AM-3818](https://smartsensebydigi.atlassian.net/browse/AM-3818) \u00b7 [AM-3685](https://smartsensebydigi.atlassian.net/browse/AM-3685)",
+                "wrap": true,
+                "size": "Small",
+                "isSubtle": true
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "warning",
+            "spacing": "Small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**2 stale In Progress tickets (5d, Jenni)**",
+                "wrap": true,
+                "size": "Small",
+                "weight": "Bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3802 ([TEST ONLY] TripsGrid column sort) and AM-3796 (Voyage Trips random data on sort) both last updated May 21 with no activity for 5 business days. Neither was mentioned in yesterday's standup. Confirm these are still in scope or deprioritized.",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3802](https://smartsensebydigi.atlassian.net/browse/AM-3802) \u00b7 [AM-3796](https://smartsensebydigi.atlassian.net/browse/AM-3796)",
+                "wrap": true,
+                "size": "Small",
+                "isSubtle": true
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "accent",
+            "spacing": "Small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**NIST backfill staging run complete \u2014 26,728 failures need resolution**",
+                "wrap": true,
+                "size": "Small",
+                "weight": "Bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3932 staging run: 436,708 sensors processed, 301,959 succeeded, 26,728 failed. Bala (AM-3936) is tweaking the HDL script to address failures; another staging run will follow. AM-3653 (parent ticket) is still formally blocked by AM-3932 and AM-3936. Production release requires a new RLM \u2014 Anicia creating today.",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3932](https://smartsensebydigi.atlassian.net/browse/AM-3932) \u00b7 [AM-3936](https://smartsensebydigi.atlassian.net/browse/AM-3936) \u00b7 [AM-3653](https://smartsensebydigi.atlassian.net/browse/AM-3653)",
+                "wrap": true,
+                "size": "Small",
+                "isSubtle": true
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "accent",
+            "spacing": "Small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Deployment queue: 8 tickets in Ready For Deployment**",
+                "wrap": true,
+                "size": "Small",
+                "weight": "Bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3708 has been in RFD since ~May 18 (8 working days). Jenni's 5 Voyage Trips RFD tickets are tied to a pending Cypress test timing decision that Jenni is resolving today to finalize the release package. AM-3872 (Gonzalo) deploys with the next SAP Cloud release. AM-3880 and AM-3750 (Sean) are also queued.",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3708](https://smartsensebydigi.atlassian.net/browse/AM-3708) \u00b7 [AM-3866](https://smartsensebydigi.atlassian.net/browse/AM-3866) \u00b7 [AM-3836](https://smartsensebydigi.atlassian.net/browse/AM-3836) \u00b7 [AM-3809](https://smartsensebydigi.atlassian.net/browse/AM-3809) \u00b7 [AM-3800](https://smartsensebydigi.atlassian.net/browse/AM-3800) \u00b7 [AM-3872](https://smartsensebydigi.atlassian.net/browse/AM-3872) \u00b7 [AM-3880](https://smartsensebydigi.atlassian.net/browse/AM-3880) \u00b7 [AM-3750](https://smartsensebydigi.atlassian.net/browse/AM-3750)",
+                "wrap": true,
+                "size": "Small",
+                "isSubtle": true
+              }
+            ]
+          },
+          {
+            "type": "TextBlock",
+            "text": "**Team Updates**   `22`",
+            "wrap": true,
+            "size": "Medium",
+            "weight": "Bolder",
+            "spacing": "Large",
+            "separator": true
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ToggleVisibility",
+                "title": "Gayhart, Ace  2 active",
+                "targetElements": [
+                  "ace"
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "Container",
+            "id": "ace",
+            "isVisible": false,
+            "items": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3885](https://smartsensebydigi.atlassian.net/browse/AM-3885) \u00b7 **Incident schema modification (nullable DeviceID+GroupID+CHECK)** \u00b7 IN TEST \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Entered IN TEST yesterday. Dependent on AM-3884 (ThresholdType seed), which Ace completed and pushed to production. No blockers reported; awaiting test pass.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3685](https://smartsensebydigi.atlassian.net/browse/AM-3685) \u00b7 **Alarm Event Stream Unification: Architecture Proposal** \u00b7 IN CODE REVIEW \u00b7 \u22655d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Architecture Board meeting was scheduled per Ace's May 21 comment. Outcome not yet reflected in Jira and not mentioned in yesterday's standup. At 5+ business days in ICR, this is the longest-stalled code review on the board. Needs status update.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ],
+            "spacing": "None"
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ToggleVisibility",
+                "title": "Whitman, Jenni  7 active",
+                "targetElements": [
+                  "jenni"
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "Container",
+            "id": "jenni",
+            "isVisible": false,
+            "items": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3708](https://smartsensebydigi.atlassian.net/browse/AM-3708) \u00b7 **Voyage Trips \u2014 Separate Search & Filter UI Components** \u00b7 Ready For Deployment \u00b7 ~8d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "In RFD since approximately May 18. Part of the Voyage Trips release package. Jenni confirmed yesterday all test plans are updated and tagging for approval; a Cypress test timing decision is needed to finalize and release the full package.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3866](https://smartsensebydigi.atlassian.net/browse/AM-3866) \u00b7 **Trips tab: spinner fix when API returns empty** \u00b7 Ready For Deployment \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Updated May 27. Ready to ship with the Voyage Trips package once the Cypress test timing question is resolved.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3836](https://smartsensebydigi.atlassian.net/browse/AM-3836) \u00b7 **Trip Stop Labels inconsistent (Map vs Table view)** \u00b7 Ready For Deployment \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Updated May 27. Bundled with Jenni's Voyage Trips release package.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3809](https://smartsensebydigi.atlassian.net/browse/AM-3809) \u00b7 **TripsGrid Data \u2014 Trip values assigned to non-trip waypoints** \u00b7 Ready For Deployment \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Updated May 27. Part of Voyage Trips package.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3800](https://smartsensebydigi.atlassian.net/browse/AM-3800) \u00b7 **TripsGrid Data \u2014 Remove ALL Test Data causing display issues** \u00b7 Ready For Deployment \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Updated May 27. Part of Voyage Trips package.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3802](https://smartsensebydigi.atlassian.net/browse/AM-3802) \u00b7 **[TEST ONLY] TripsGrid UI \u2014 Column sort controls non-functional** \u00b7 In Progress \u00b7 \u22655d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "No Jira activity since May 21 and no mention in yesterday's standup. TEST ONLY ticket \u2014 may be deprioritized or waiting on upstream Voyage Trips work. Needs a status update.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3796](https://smartsensebydigi.atlassian.net/browse/AM-3796) \u00b7 **Voyage Trips \u2014 Random Data in Trips Table on column sort** \u00b7 In Progress \u00b7 \u22655d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Same situation as AM-3802 \u2014 no activity since May 21. Related to the Trips table data fix cluster. Confirm scope and status.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ],
+            "spacing": "None"
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ToggleVisibility",
+                "title": "Caviness, Philip  3 active",
+                "targetElements": [
+                  "philip"
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "Container",
+            "id": "philip",
+            "isVisible": false,
+            "items": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3850](https://smartsensebydigi.atlassian.net/browse/AM-3850) \u00b7 **PostgreSQL Minor Version Upgrade \u2014 staging & prod voyage-zonedb** \u00b7 In Progress \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "QA upgrade (AM-3849) complete yesterday in ~3 min, no errors \u2014 good baseline. DB stage update for staging is scheduled for 1:30 PM ET today. Production timing TBD. Low-priority bug logged: deleting a zone does not remove its AWS GeoFence.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3572](https://smartsensebydigi.atlassian.net/browse/AM-3572) \u00b7 **[AssetsAPI] PUT thresholdTemplates/{id}/tags** \u00b7 IN CODE REVIEW \u00b7 2d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Philip completed local integration tests this morning and plans QA deployment today. Exactly at the 2-day ICR threshold. PR build will fail QA integration tests until code is deployed to QA (expected behavior per Philip).",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3571](https://smartsensebydigi.atlassian.net/browse/AM-3571) \u00b7 **[AssetsAPI] PUT thresholdTemplates/{id}/notificationRecipients** \u00b7 In Progress \u00b7 \u22655d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Jira flag set May 15 citing DEVOPS-2712 (Jenkins ISO environment). Philip confirmed in yesterday's standup that code and integration tests are complete; needs same secondary account setup as AM-3572. Jira status and flag need update to IN CODE REVIEW.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ],
+            "spacing": "None"
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ToggleVisibility",
+                "title": "Null, Scott  2 active",
+                "targetElements": [
+                  "scott"
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "Container",
+            "id": "scott",
+            "isVisible": false,
+            "items": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3932](https://smartsensebydigi.atlassian.net/browse/AM-3932) \u00b7 **NIST Backfill \u2014 Allow Blank Model/SKU for HDL** \u00b7 IN TEST \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "PR approved, deployed to staging. Staging run completed: 436,708 sensors processed \u2014 301,959 succeeded, 26,728 failed, 108,021 skipped (already exist). Bala is tweaking the HDL script to address failures before next run. Production release requires a new RLM \u2014 Anicia creating today.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3653](https://smartsensebydigi.atlassian.net/browse/AM-3653) \u00b7 **NIST Historical Backfill \u2014 Dry-Run Validation and Live Execution** \u00b7 IN TEST \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Parent ticket. CalLabs backfill live execution complete (May 20 comment). HDL backfill is the remaining work, dependent on AM-3932 and AM-3936. Active collaboration between Scott and Bala.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ],
+            "spacing": "None"
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ToggleVisibility",
+                "title": "Somasundaram, Balakrishnan  2 active",
+                "targetElements": [
+                  "bala"
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "Container",
+            "id": "bala",
+            "isVisible": false,
+            "items": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3936](https://smartsensebydigi.atlassian.net/browse/AM-3936) \u00b7 **HDL Calibration/Certification Correction for NIST Backfill** \u00b7 IN TEST \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Closely coupled with AM-3932. Bala is finalizing the HDL script tweak for the 3-step backfill process. Once complete, Scott executes Step 1 in staging. Active work \u2014 no blockers beyond the pending script change.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3817](https://smartsensebydigi.atlassian.net/browse/AM-3817) \u00b7 **[AssetsAPI] GET thresholdTemplates/{id}/tags** \u00b7 IN CODE REVIEW \u00b7 \u22655d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Waiting for a peer's PUT code to merge to develop before Bala can fix integration tests (to avoid a branch conflict). Bala stated no blockers beyond this merge dependency. Peer merge timing is the gating factor.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ],
+            "spacing": "None"
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ToggleVisibility",
+                "title": "Brown, Sean  3 active",
+                "targetElements": [
+                  "sean"
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "Container",
+            "id": "sean",
+            "isVisible": false,
+            "items": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3935](https://smartsensebydigi.atlassian.net/browse/AM-3935) \u00b7 **Make Incident.DeviceId nullable (C# entity, model, ViewModels)** \u00b7 In Progress \u00b7 2d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Picked up after AM-3880 merged. Sean described it as 'very close to in review' \u2014 just needs integration tests added. Expected to move to IN CODE REVIEW today.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3880](https://smartsensebydigi.atlassian.net/browse/AM-3880) \u00b7 **Exported rows count mismatch fix** \u00b7 Ready For Deployment \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Final approval obtained and merged to develop yesterday. Ready for production deployment.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3750](https://smartsensebydigi.atlassian.net/browse/AM-3750) \u00b7 **Temperatures in CSV double-converted to Fahrenheit** \u00b7 Ready For Deployment \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Updated May 27. In RFD, awaiting deployment.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ],
+            "spacing": "None"
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ToggleVisibility",
+                "title": "Santiago, Irving  3 active",
+                "targetElements": [
+                  "irving"
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "Container",
+            "id": "irving",
+            "isVisible": false,
+            "items": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3821](https://smartsensebydigi.atlassian.net/browse/AM-3821) \u00b7 **TripsGrid UI \u2014 User can't change page on selected trip** \u00b7 IN CODE REVIEW \u00b7 1d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Irving is addressing PR comments \u2014 described as 'minor comments' remaining. Updated May 27. Active work in progress, on track.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3818](https://smartsensebydigi.atlassian.net/browse/AM-3818) \u00b7 **[AssetsAPI] GET thresholdTemplates/{id}/notificationRecipients** \u00b7 IN CODE REVIEW \u00b7 \u22655d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Waiting for Philip's help to run integration tests locally against TWA. Philip confirmed during yesterday's standup he would assist. No Jira update since May 21 \u2014 needs movement once Philip's help is applied today.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira, Fathom*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "[AM-3806](https://smartsensebydigi.atlassian.net/browse/AM-3806) \u00b7 **Voyage Trips \u2014 Trip Stop Icons not Displayed on Map** \u00b7 In Progress \u00b7 2d",
+                    "wrap": true,
+                    "size": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Irving picked this up after it was assigned May 26. Updated May 26. 2 days in progress \u2014 within normal range, no blockers reported.",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Sources: Jira*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ],
+            "spacing": "None"
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ToggleVisibility",
+                "title": "**Flagged**   `7`",
+                "targetElements": [
+                  "flagged-container"
+                ]
+              }
+            ],
+            "spacing": "Large"
+          },
+          {
+            "type": "Container",
+            "id": "flagged-container",
+            "isVisible": false,
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "\ud83d\udfe0 **[AM-3817](https://smartsensebydigi.atlassian.net/browse/AM-3817)** \u00b7 GET thresholdTemplates tags \u00b7 IN CODE REVIEW \u00b7 \u22655d \u00b7 \u22655d no approval movement; waiting peer merge \u00b7 Somasundaram, Balakrishnan",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "\ud83d\udfe0 **[AM-3818](https://smartsensebydigi.atlassian.net/browse/AM-3818)** \u00b7 GET thresholdTemplates notificationRecipients \u00b7 IN CODE REVIEW \u00b7 \u22655d \u00b7 \u22655d no approval; waiting Philip TWA integration test help \u00b7 Santiago, Irving",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "\ud83d\udfe0 **[AM-3685](https://smartsensebydigi.atlassian.net/browse/AM-3685)** \u00b7 Alarm Event Stream Unification: Architecture Proposal \u00b7 IN CODE REVIEW \u00b7 \u22655d \u00b7 \u22655d awaiting Architecture Board decision (May 21 comment) \u00b7 Gayhart, Ace",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "\ud83d\udfe0 **[AM-3802](https://smartsensebydigi.atlassian.net/browse/AM-3802)** \u00b7 [TEST ONLY] TripsGrid UI column sort \u00b7 In Progress \u00b7 \u22655d \u00b7 \u22655d no activity, not mentioned in standup \u00b7 Whitman, Jenni",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "\ud83d\udfe0 **[AM-3796](https://smartsensebydigi.atlassian.net/browse/AM-3796)** \u00b7 Voyage Trips random data on sort \u00b7 In Progress \u00b7 \u22655d \u00b7 \u22655d no activity, not mentioned in standup \u00b7 Whitman, Jenni",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "\ud83d\udfe0 **[AM-3571](https://smartsensebydigi.atlassian.net/browse/AM-3571)** \u00b7 PUT thresholdTemplates notificationRecipients \u00b7 In Progress \u00b7 \u22655d \u00b7 \u22655d no Jira update; code actually done per standup (needs status update) \u00b7 Caviness, Philip",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "\ud83d\udfe0 **[AM-3572](https://smartsensebydigi.atlassian.net/browse/AM-3572)** \u00b7 PUT thresholdTemplates tags \u00b7 IN CODE REVIEW \u00b7 2d \u00b7 2d in ICR, at threshold; QA deployment planned today \u00b7 Caviness, Philip",
+                "wrap": true,
+                "size": "Small"
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ToggleVisibility",
+                "title": "**Completed This Sprint**   `8`",
+                "targetElements": [
+                  "completed-container"
+                ]
+              }
+            ],
+            "spacing": "Large"
+          },
+          {
+            "type": "Container",
+            "id": "completed-container",
+            "isVisible": false,
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Done**",
+                "wrap": true,
+                "size": "Small",
+                "weight": "Bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3884](https://smartsensebydigi.atlassian.net/browse/AM-3884) \u00b7 Gayhart, Ace \u00b7 ThresholdType seed row + ThresholdTemplate cluster columns",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3881](https://smartsensebydigi.atlassian.net/browse/AM-3881) \u00b7 Gayhart, Ace \u00b7 CLAUDE.md update with new conventions",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3849](https://smartsensebydigi.atlassian.net/browse/AM-3849) \u00b7 Caviness, Philip \u00b7 PostgreSQL Minor Version Upgrade voyage-zonedb-qa",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3580](https://smartsensebydigi.atlassian.net/browse/AM-3580) \u00b7 Curbelo, Gonzalo \u00b7 [AssetsAPI] Audit logging infrastructure for threshold templates",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-2989](https://smartsensebydigi.atlassian.net/browse/AM-2989) \u00b7 Gayhart, Ace \u00b7 Create Feature Flag for Cluster Alarms",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "**Closed**",
+                "wrap": true,
+                "size": "Small",
+                "weight": "Bolder",
+                "spacing": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3934](https://smartsensebydigi.atlassian.net/browse/AM-3934) \u00b7 Gayhart, Ace \u00b7 Delete 24 obsolete test groups from QA environment",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3869](https://smartsensebydigi.atlassian.net/browse/AM-3869) \u00b7 Gayhart, Ace \u00b7 [ENREQ-8178] CVS \u2014 Front Store Removal",
+                "wrap": true,
+                "size": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3700](https://smartsensebydigi.atlassian.net/browse/AM-3700) \u00b7 Esteban Gatjens \u00b7 [TEST ONLY][Asset API] POST metadata 500 error fix",
+                "wrap": true,
+                "size": "Small"
+              }
+            ],
+            "spacing": "Small"
+          }
+        ]
+      }
+    }
+  ]
+}
