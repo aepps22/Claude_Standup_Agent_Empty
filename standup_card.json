@@ -1,0 +1,2187 @@
+{
+  "type": "message",
+  "attachments": [
+    {
+      "contentType": "application/vnd.microsoft.card.adaptive",
+      "content": {
+        "type": "AdaptiveCard",
+        "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+        "version": "1.5",
+        "body": [
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "Asset Monitoring — Daily Standup",
+                "wrap": true,
+                "size": "large",
+                "weight": "bolder"
+              },
+              {
+                "type": "ColumnSet",
+                "columns": [
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "**June 2, 2026**",
+                        "wrap": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Column",
+                    "width": "auto",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "AM Sprint 32",
+                        "wrap": true,
+                        "isSubtle": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Column",
+                    "width": "auto",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "9:30 AM ET",
+                        "wrap": true,
+                        "isSubtle": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "style": "emphasis"
+          },
+          {
+            "type": "TextBlock",
+            "text": "**SPRINT SUMMARY**",
+            "wrap": true,
+            "weight": "bolder",
+            "spacing": "medium"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**44**",
+                    "wrap": true,
+                    "size": "extraLarge",
+                    "weight": "bolder",
+                    "horizontalAlignment": "Center"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Total",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "horizontalAlignment": "Center"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**66%**",
+                    "wrap": true,
+                    "size": "extraLarge",
+                    "weight": "bolder",
+                    "color": "warning",
+                    "horizontalAlignment": "Center"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Burndown",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "horizontalAlignment": "Center"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "exp. 90% (Day 9/10)",
+                    "wrap": true,
+                    "size": "small",
+                    "color": "warning",
+                    "horizontalAlignment": "Center"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**6**",
+                    "wrap": true,
+                    "size": "extraLarge",
+                    "weight": "bolder",
+                    "color": "attention",
+                    "horizontalAlignment": "Center"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Flagged",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "horizontalAlignment": "Center"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**No**",
+                    "wrap": true,
+                    "size": "extraLarge",
+                    "weight": "bolder",
+                    "color": "attention",
+                    "horizontalAlignment": "Center"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "On Track",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "horizontalAlignment": "Center"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**🔍 INSIGHTS**",
+                    "wrap": true,
+                    "weight": "bolder"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "5",
+                    "wrap": true,
+                    "weight": "bolder",
+                    "color": "attention"
+                  }
+                ]
+              }
+            ],
+            "spacing": "medium"
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Sprint ends tomorrow — 15 tickets still active**",
+                "wrap": true,
+                "weight": "bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "Day 9 of 10. Burndown 66% vs expected 90%. The June 1 ssbd-cloud release cleared 19 tickets in one batch, but 15 remain across In Progress, Code Review, In Test, and Ready For Deployment. Today is the last full working day of the sprint.",
+                "wrap": true,
+                "size": "small"
+              }
+            ],
+            "style": "attention",
+            "spacing": "none"
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**ssbd-cloud release gated: Testim failures + missing CalLab test instructions**",
+                "wrap": true,
+                "weight": "bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "Sara is fixing Testim failures (QA account reconfiguration). Jenni is waiting on CalLab documentation to complete the final manual test — no one currently knows where it lives. AM-3953 has no linked TestRail test cases (Emily flagged June 1). [Fathom]",
+                "wrap": true,
+                "size": "small"
+              }
+            ],
+            "style": "attention",
+            "spacing": "none"
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Shared DEVOPS-2712 blocker: AM-3571 (Philip) + AM-3818 (Irving) — 12 days stale**",
+                "wrap": true,
+                "weight": "bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "Both tickets carry a 'Blocked by DEVOPS-2712' flag added May 15. No Jira update since May 21. Resolution unblocks both simultaneously — status check needed today.",
+                "wrap": true,
+                "size": "small"
+              }
+            ],
+            "style": "warning",
+            "spacing": "none"
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**AM-3817 PR awaiting Ace's review — Bala named as blocked**",
+                "wrap": true,
+                "weight": "bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "Bala confirmed in yesterday's standup he raised a PR for AM-3817 (GET threshold template tags) after fixing a failing test. Ace was explicitly assigned the action item to review and approve today. [Fathom]",
+                "wrap": true,
+                "size": "small"
+              }
+            ],
+            "style": "warning",
+            "spacing": "none"
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**AM-3886 (4d, no review activity) blocks cluster alarm chain AM-3888 + AM-3889**",
+                "wrap": true,
+                "weight": "bolder"
+              },
+              {
+                "type": "TextBlock",
+                "text": "Ace's AM-3886 (ClusterAlarmMember table) has been in code review since May 29 with no comments. Gates Gonzalo's AM-3888 and Ace's AM-3889. Reviewing today keeps the cluster alarm feature moving.",
+                "wrap": true,
+                "size": "small"
+              }
+            ],
+            "style": "warning",
+            "spacing": "none"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**👥 TEAM UPDATES**",
+                    "wrap": true,
+                    "weight": "bolder"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "8",
+                    "wrap": true,
+                    "isSubtle": true
+                  }
+                ]
+              }
+            ],
+            "spacing": "medium"
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Gayhart, Ace**  ·  3 active",
+                "wrap": true
+              }
+            ],
+            "selectAction": {
+              "type": "Action.ToggleVisibility",
+              "title": "▼",
+              "targetElements": [
+                "ace-tix"
+              ]
+            }
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3889](https://smartsensebydigi.atlassian.net/browse/AM-3889)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**Add cluster detection module to DHC**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "In Progress",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "1d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "default"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Blockers AM-3884/AM-3887/AM-2989 all Done. AM-3886 (IN CODE REVIEW) is current upstream gate. Ace confirmed active work in yesterday's standup.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3886](https://smartsensebydigi.atlassian.net/browse/AM-3886)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**Add ClusterAlarmMember table**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN CODE REVIEW",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "4d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "warning"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "PRs raised last week; no Jira activity or comments in 4 days. Blocks AM-3888 and AM-3892. Review today unblocks cluster alarm chain.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3685](https://smartsensebydigi.atlassian.net/browse/AM-3685)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**Alarm Event Stream Unification: Architecture Proposal**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN TEST",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "4d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "warning"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Architecture board 'mostly approved' per May 29 comment. Awaiting Matt Stowe's response. Gate: Stowe's reply.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              }
+            ],
+            "id": "ace-tix",
+            "isVisible": false
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Santiago, Irving**  ·  3 active",
+                "wrap": true
+              }
+            ],
+            "selectAction": {
+              "type": "Action.ToggleVisibility",
+              "title": "▼",
+              "targetElements": [
+                "irving-tix"
+              ]
+            }
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3806](https://smartsensebydigi.atlassian.net/browse/AM-3806)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**[TEST ONLY] Voyage Trip Stop Icons Not Displayed**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "In Progress",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "1d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "default"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Marked TEST ONLY by Anicia on June 1. Irving believes issue not reproducible; he and Charles to verify in QA ~noon. If confirmed working, ticket closes with no code changes.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3818](https://smartsensebydigi.atlassian.net/browse/AM-3818)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**[AssetsAPI] GET notification recipients**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN CODE REVIEW",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "12d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "warning"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Blocked by DEVOPS-2712 since May 15; Jira last updated May 21 (12d). Irving still working through PR issues per standup. DEVOPS-2712 resolution unblocks both AM-3818 and AM-3571.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3821](https://smartsensebydigi.atlassian.net/browse/AM-3821)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**TripsGrid UI — User Cannot Change Page When Trip Point Selected**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN TEST",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "1d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "default"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Moved to IN TEST by Irving in yesterday's standup. Waiting for TRC testing before in-game testing begins. No blockers beyond TRC.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              }
+            ],
+            "id": "irving-tix",
+            "isVisible": false
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Caviness, Philip**  ·  2 active",
+                "wrap": true
+              }
+            ],
+            "selectAction": {
+              "type": "Action.ToggleVisibility",
+              "title": "▼",
+              "targetElements": [
+                "philip-tix"
+              ]
+            }
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3571](https://smartsensebydigi.atlassian.net/browse/AM-3571)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**[AssetsAPI] PUT notification recipients**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "In Progress",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "12d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "warning"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Blocked by DEVOPS-2712 since May 15; Jira last updated May 21 (12d). Philip confirmed active work in standup but reported D: drive hardware failure slowing local dev.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3572](https://smartsensebydigi.atlassian.net/browse/AM-3572)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**[AssetsAPI] PUT threshold template tags**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN CODE REVIEW",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "4d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "warning"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "May 28 comment says 'Moving back to In Progress' but Jira still shows IN CODE REVIEW. Branch PR awaiting approval; Jira status update needed.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              }
+            ],
+            "id": "philip-tix",
+            "isVisible": false
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Brown, Sean**  ·  1 active",
+                "wrap": true
+              }
+            ],
+            "selectAction": {
+              "type": "Action.ToggleVisibility",
+              "title": "▼",
+              "targetElements": [
+                "sean-tix"
+              ]
+            }
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3935](https://smartsensebydigi.atlassian.net/browse/AM-3935)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**Make Incident.DeviceId nullable (cluster incidents)**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN CODE REVIEW",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "1d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "default"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sean added test plan on June 1 (his own standup action item). 1 pytest integration test + unit tests documented. Ready for code review.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              }
+            ],
+            "id": "sean-tix",
+            "isVisible": false
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Curbelo, Gonzalo**  ·  1 active",
+                "wrap": true
+              }
+            ],
+            "selectAction": {
+              "type": "Action.ToggleVisibility",
+              "title": "▼",
+              "targetElements": [
+                "gonzalo-tix"
+              ]
+            }
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3888](https://smartsensebydigi.atlassian.net/browse/AM-3888)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**Extend POST/GET thresholdTemplates for cluster fields**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "In Progress",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "1d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "default"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Three PRs raised (Helm, ArgoCD, code change) as of June 1. Addressing review feedback; progressing on integration and pytest suites. Upstream blockers Done.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              }
+            ],
+            "id": "gonzalo-tix",
+            "isVisible": false
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Null, Scott**  ·  3 active",
+                "wrap": true
+              }
+            ],
+            "selectAction": {
+              "type": "Action.ToggleVisibility",
+              "title": "▼",
+              "targetElements": [
+                "scott-tix"
+              ]
+            }
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3653](https://smartsensebydigi.atlassian.net/browse/AM-3653)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**NIST Historical Backfill: Dry-Run Validation & Live Execution**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN CODE REVIEW",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "1d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "default"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Updating RLM 860. 178 integration tests pass, 5 fail, 12 x-failed. Test plan approval from Kristin and Emily pending. Resolving 5 failures is the deployment gate.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3953](https://smartsensebydigi.atlassian.net/browse/AM-3953)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**NIST Backfill: Rework Calibration Due Date Logic [backfill=true]**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "Ready For Deployment",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "1d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "default"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Ready for RLM 860. Emily flagged June 1: no TestRail test cases linked. ~100k certs validated in staging. Gated on RLM 860 approval.  Sources: Jira",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3932](https://smartsensebydigi.atlassian.net/browse/AM-3932)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**NIST Backfill: Allow Blank Model/SKU on POST calibrated/sensors**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "Ready For Deployment",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "1d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "default"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Deploys with AM-3953 in RLM 860. Unit tests cover this transient backfill change. Both deploy together once approved.  Sources: Jira",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              }
+            ],
+            "id": "scott-tix",
+            "isVisible": false
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Whitman, Jenni**  ·  1 active",
+                "wrap": true
+              }
+            ],
+            "selectAction": {
+              "type": "Action.ToggleVisibility",
+              "title": "▼",
+              "targetElements": [
+                "jenni-tix"
+              ]
+            }
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3701](https://smartsensebydigi.atlassian.net/browse/AM-3701)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**Voyage Map Popup Displays Cellular When Signal Type is GPS**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN CODE REVIEW",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "1d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "default"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Test plan review requested June 1; test case linked. Low-priority Voyage bug fix. No blockers beyond reviewer availability.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              }
+            ],
+            "id": "jenni-tix",
+            "isVisible": false
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Somasundaram, Balakrishnan**  ·  1 active",
+                "wrap": true
+              }
+            ],
+            "selectAction": {
+              "type": "Action.ToggleVisibility",
+              "title": "▼",
+              "targetElements": [
+                "bala-tix"
+              ]
+            }
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3817](https://smartsensebydigi.atlassian.net/browse/AM-3817)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small",
+                            "weight": "bolder"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**[AssetsAPI] GET threshold template tags**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN CODE REVIEW",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "12d",
+                            "wrap": true,
+                            "size": "small",
+                            "color": "warning"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Bala confirmed in yesterday's standup he raised a PR after fixing a failing test. Ace explicitly assigned to review and approve today. Jira last updated May 21 but PR is live.  Sources: Jira, Fathom",
+                    "wrap": true,
+                    "size": "small",
+                    "spacing": "none"
+                  }
+                ]
+              }
+            ],
+            "id": "bala-tix",
+            "isVisible": false
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**⚠️ FLAGGED**",
+                    "wrap": true,
+                    "weight": "bolder"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "6",
+                    "wrap": true,
+                    "weight": "bolder",
+                    "color": "attention"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "ActionSet",
+                    "actions": [
+                      {
+                        "type": "Action.ToggleVisibility",
+                        "title": "Show/Hide",
+                        "targetElements": [
+                          "flagged-body"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "spacing": "medium"
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "●",
+                            "wrap": true,
+                            "color": "warning",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3571](https://smartsensebydigi.atlassian.net/browse/AM-3571)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**[AssetsAPI] PUT notification recipients**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "In Progress",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "12d  ·  DEVOPS-2712 blocker · 12d stale  ·  Caviness, Philip",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "●",
+                            "wrap": true,
+                            "color": "warning",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3818](https://smartsensebydigi.atlassian.net/browse/AM-3818)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**[AssetsAPI] GET notification recipients**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN CODE REVIEW",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "12d  ·  DEVOPS-2712 blocker · 12d stale  ·  Santiago, Irving",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "●",
+                            "wrap": true,
+                            "color": "warning",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3817](https://smartsensebydigi.atlassian.net/browse/AM-3817)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**[AssetsAPI] GET threshold template tags**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN CODE REVIEW",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "12d  ·  12d stale · awaiting Ace review  ·  Somasundaram, Bala",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "●",
+                            "wrap": true,
+                            "color": "warning",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3886](https://smartsensebydigi.atlassian.net/browse/AM-3886)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**Add ClusterAlarmMember table**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN CODE REVIEW",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "4d  ·  4d no activity · no comments  ·  Gayhart, Ace",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "●",
+                            "wrap": true,
+                            "color": "warning",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3572](https://smartsensebydigi.atlassian.net/browse/AM-3572)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**[AssetsAPI] PUT threshold template tags**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "IN CODE REVIEW",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "4d  ·  Status/comment mismatch  ·  Caviness, Philip",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "spacing": "none"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "items": [
+                  {
+                    "type": "ColumnSet",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "●",
+                            "wrap": true,
+                            "color": "warning",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "[AM-3953](https://smartsensebydigi.atlassian.net/browse/AM-3953)",
+                            "wrap": true,
+                            "color": "accent",
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**NIST Backfill: Rework Calibration Due Date Logic**",
+                            "wrap": true,
+                            "size": "small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "Ready For Deployment",
+                            "wrap": true,
+                            "size": "small",
+                            "isSubtle": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "1d  ·  No TestRail test cases (Emily flagged Jun 1)  ·  Null, Scott",
+                    "wrap": true,
+                    "size": "small",
+                    "isSubtle": true,
+                    "spacing": "none"
+                  }
+                ]
+              }
+            ],
+            "id": "flagged-body",
+            "isVisible": false
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**✅ COMPLETED THIS SPRINT**",
+                    "wrap": true,
+                    "weight": "bolder"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "29",
+                    "wrap": true,
+                    "weight": "bolder",
+                    "color": "good"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "ActionSet",
+                    "actions": [
+                      {
+                        "type": "Action.ToggleVisibility",
+                        "title": "Show/Hide",
+                        "targetElements": [
+                          "completed-body"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "spacing": "medium"
+          },
+          {
+            "type": "Container",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Done (18)**",
+                "wrap": true,
+                "weight": "bolder",
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3942](https://smartsensebydigi.atlassian.net/browse/AM-3942) (Whitman) — Trips CSV Extra Characters in Temperature Values",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3936](https://smartsensebydigi.atlassian.net/browse/AM-3936) (Somasundaram) — Correction of HDL Calibration/Certification Issues",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3887](https://smartsensebydigi.atlassian.net/browse/AM-3887) (Gayhart) — Data warehouse coordination",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3885](https://smartsensebydigi.atlassian.net/browse/AM-3885) (Gayhart) — Incident schema modification (nullable DeviceID + GroupID)",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3884](https://smartsensebydigi.atlassian.net/browse/AM-3884) (Gayhart) — ThresholdType seed row + ThresholdTemplate cluster columns",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3881](https://smartsensebydigi.atlassian.net/browse/AM-3881) (Gayhart) — [AssetsAPI] Update CLAUDE.md conventions",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3880](https://smartsensebydigi.atlassian.net/browse/AM-3880) (Brown) — [UI] Exported rows do not match table row count",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3872](https://smartsensebydigi.atlassian.net/browse/AM-3872) (Curbelo) — [ENREQ-8019] Unable to download NIST certs",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3866](https://smartsensebydigi.atlassian.net/browse/AM-3866) (Whitman) — Trips tab spinner never resolves for short time ranges",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3850](https://smartsensebydigi.atlassian.net/browse/AM-3850) (Caviness) — PostgreSQL Minor Version Upgrade voyage-zonedb prod",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3849](https://smartsensebydigi.atlassian.net/browse/AM-3849) (Caviness) — PostgreSQL Minor Version Upgrade voyage-zonedb-qa",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3836](https://smartsensebydigi.atlassian.net/browse/AM-3836) (Whitman) — Trip Stop Labels Inconsistent (Map vs Table)",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3809](https://smartsensebydigi.atlassian.net/browse/AM-3809) (Whitman) — Voyage TripsGrid — Trip Values Assigned to Non-Trip Positions",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3800](https://smartsensebydigi.atlassian.net/browse/AM-3800) (Whitman) — Voyage TripsGrid — Remove ALL Test Data",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3750](https://smartsensebydigi.atlassian.net/browse/AM-3750) (Brown) — [UI] Temperatures in Trips CSV Double Converted",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3708](https://smartsensebydigi.atlassian.net/browse/AM-3708) (Whitman) — Voyage Trips — Separate Search & Filter UI Components",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3580](https://smartsensebydigi.atlassian.net/browse/AM-3580) (Curbelo) — [AssetsAPI] Audit logging for threshold templates",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-2989](https://smartsensebydigi.atlassian.net/browse/AM-2989) (Gayhart) — Create Feature Flag for Cluster Alarms",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "**Closed (11)**",
+                "wrap": true,
+                "weight": "bolder",
+                "size": "small",
+                "spacing": "medium"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3934](https://smartsensebydigi.atlassian.net/browse/AM-3934) (Gayhart) — Delete 24 obsolete test groups from QA",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3869](https://smartsensebydigi.atlassian.net/browse/AM-3869) (Gayhart) — [ENREQ-8178] CVS Front Store Removal",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3810](https://smartsensebydigi.atlassian.net/browse/AM-3810) (Whitman) — [TEST ONLY] Unexpected icon in Temperature filter",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3804](https://smartsensebydigi.atlassian.net/browse/AM-3804) (Whitman) — [TEST ONLY] Filter button does not filter results",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3802](https://smartsensebydigi.atlassian.net/browse/AM-3802) (Whitman) — [TEST ONLY] Column sort controls non-functional",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3796](https://smartsensebydigi.atlassian.net/browse/AM-3796) (Whitman) — Random Data Stored in Trips Table When Sorting",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3794](https://smartsensebydigi.atlassian.net/browse/AM-3794) (Whitman) — [TEST ONLY] Last Temperature column blank",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3791](https://smartsensebydigi.atlassian.net/browse/AM-3791) (Whitman) — [TEST ONLY] Return to Default scope unclear",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3790](https://smartsensebydigi.atlassian.net/browse/AM-3790) (Whitman) — [TEST ONLY] TRIP column empty when searching by Asset Name",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3789](https://smartsensebydigi.atlassian.net/browse/AM-3789) (Whitman) — [TEST ONLY] Disable Date/Time selector in active Filter state",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "[AM-3700](https://smartsensebydigi.atlassian.net/browse/AM-3700) (Gatjens) — [TEST ONLY][AssetsAPI] POST metadata 500 Internal Server Error",
+                "wrap": true,
+                "size": "small"
+              }
+            ],
+            "id": "completed-body",
+            "isVisible": false
+          }
+        ]
+      }
+    }
+  ]
+}
