@@ -1,0 +1,990 @@
+{
+  "type": "message",
+  "attachments": [
+    {
+      "contentType": "application/vnd.microsoft.card.adaptive",
+      "contentUrl": null,
+      "content": {
+        "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+        "type": "AdaptiveCard",
+        "version": "1.2",
+        "msteams": {
+          "width": "Full"
+        },
+        "body": [
+          {
+            "type": "Container",
+            "style": "emphasis",
+            "bleed": true,
+            "items": [
+              {
+                "type": "ColumnSet",
+                "columns": [
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Asset Monitoring  ·  Daily Standup",
+                        "size": "Large",
+                        "weight": "Bolder"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "June 4, 2026  ·  AM Sprint 32  ·  9:21 AM ET",
+                        "spacing": "None",
+                        "isSubtle": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TextBlock",
+            "text": "SPRINT SUMMARY",
+            "size": "Small",
+            "weight": "Bolder",
+            "spacing": "Medium",
+            "color": "Accent"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": 1,
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "Total Tickets",
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "49",
+                    "size": "ExtraLarge",
+                    "weight": "Bolder",
+                    "spacing": "None"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": 1,
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "Burndown",
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "82%",
+                    "size": "ExtraLarge",
+                    "weight": "Bolder",
+                    "color": "Warning",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Warning",
+                    "size": "Small",
+                    "color": "Warning",
+                    "spacing": "None"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": 1,
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "Flagged",
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "3",
+                    "size": "ExtraLarge",
+                    "weight": "Bolder",
+                    "color": "Attention",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Attention",
+                    "size": "Small",
+                    "color": "Attention",
+                    "spacing": "None"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": 1,
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "On Track",
+                    "size": "Small",
+                    "isSubtle": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "No",
+                    "size": "ExtraLarge",
+                    "weight": "Bolder",
+                    "color": "Attention",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Attention",
+                    "size": "Small",
+                    "color": "Attention",
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TextBlock",
+            "text": "INSIGHTS  ·  3",
+            "size": "Small",
+            "weight": "Bolder",
+            "spacing": "Medium",
+            "color": "Accent"
+          },
+          {
+            "type": "Container",
+            "style": "warning",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "Code Review Stalled — AM-3818 (21d) & AM-3817 (16d), both Sprint 31 carry-overs",
+                "weight": "Bolder",
+                "wrap": true
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3818 (Irving Santiago) has been In Code Review since May 13 — 21 days, the longest-stalled active ticket. Anicia flagged it on May 15. Yesterday’s standup confirmed Irving is actively addressing PR quality comments and resolving a QA integration test issue, but no reviewer approval has come through. AM-3817 (Bala Somasundaram) is at 16 days since May 19 with no standup mention and no Jira activity since May 5. Both need a reviewer to act today.",
+                "wrap": true,
+                "spacing": "Small"
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "warning",
+            "spacing": "Small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "AM-3888 Status Gap — PR committed verbally Jun 3, Jira still shows In Progress (7 days in status)",
+                "weight": "Bolder",
+                "wrap": true
+              },
+              {
+                "type": "TextBlock",
+                "text": "Gonzalo’s AM-3888 (Extend thresholdTemplates for cluster fields) was unblocked June 3 using ssbd-services as a tech debt workaround, with a PR expected that same day. Jira still shows In Progress — if the PR was submitted to Bitbucket, the ticket needs to move to Code Review today.",
+                "wrap": true,
+                "spacing": "Small"
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "accent",
+            "spacing": "Small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "Sprint 32 Wrapping — review complete Jun 3, 9 tickets remain; 2 members partially out",
+                "weight": "Bolder",
+                "wrap": true
+              },
+              {
+                "type": "TextBlock",
+                "text": "Sprint 32 review completed June 3 with 82% done (40/49 tickets). Nine tickets still active. Scott Null is on PTO Friday (Jun 5). Philip Caviness is out this afternoon. Neither has a blocking dependency expected for today’s work.",
+                "wrap": true,
+                "spacing": "Small"
+              }
+            ]
+          },
+          {
+            "type": "TextBlock",
+            "text": "TEAM UPDATES  ·  6 members",
+            "size": "Small",
+            "weight": "Bolder",
+            "spacing": "Medium",
+            "color": "Accent"
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ShowCard",
+                "title": "Ace Gayhart  ·  1 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3889",
+                                  "color": "Accent",
+                                  "weight": "Bolder"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Add cluster detection module to DHC  ·  IN CODE REVIEW  ·  0d",
+                                  "wrap": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Entered code review today. Ace committed to unit tests in yesterday’s standup and has followed through — solid delivery. No blockers visible.",
+                          "wrap": true,
+                          "spacing": "Small",
+                          "isSubtle": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira, Fathom",
+                          "size": "Small",
+                          "isSubtle": true,
+                          "spacing": "Small"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Action.ShowCard",
+                "title": "Philip Caviness  ·  2 active  —  out this afternoon",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3572",
+                                  "color": "Accent",
+                                  "weight": "Bolder"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Implement PUT tags  ·  IN TEST  ·  0d",
+                                  "wrap": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "All PR feedback addressed and integration tests passing as of yesterday’s standup. Now in test with fresh activity today. Philip is out this afternoon; testing can proceed independently. No blockers.",
+                          "wrap": true,
+                          "spacing": "Small",
+                          "isSubtle": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira, Fathom",
+                          "size": "Small",
+                          "isSubtle": true,
+                          "spacing": "Small"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "spacing": "Small",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3571",
+                                  "color": "Accent",
+                                  "weight": "Bolder"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Implement PUT notification recipients  ·  IN CODE REVIEW  ·  1d",
+                                  "wrap": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Philip was addressing reviewer feedback locally yesterday and planned to push after local testing. Now in code review — 1 day in, within the 2-day threshold. No blockers.",
+                          "wrap": true,
+                          "spacing": "Small",
+                          "isSubtle": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira, Fathom",
+                          "size": "Small",
+                          "isSubtle": true,
+                          "spacing": "Small"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Action.ShowCard",
+                "title": "●  Balakrishnan Somasundaram  ·  1 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3817",
+                                  "color": "Accent",
+                                  "weight": "Bolder"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Implement GET tags  ·  IN CODE REVIEW  ·  16d  ⚠",
+                                  "wrap": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "In Code Review since May 19 — 16 days. A Sprint 31 carry-over with no Jira activity since Philip’s refinement comment on May 5, before the ticket even entered code review. Not mentioned in yesterday’s standup. This review appears stalled and needs direct follow-up at today’s standup to identify the reviewer and unblock approval.",
+                          "wrap": true,
+                          "spacing": "Small",
+                          "isSubtle": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira",
+                          "size": "Small",
+                          "isSubtle": true,
+                          "spacing": "Small"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Action.ShowCard",
+                "title": "●  Irving Santiago  ·  3 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3818",
+                                  "color": "Accent",
+                                  "weight": "Bolder"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Implement GET notification recipients  ·  IN CODE REVIEW  ·  21d  ⚠",
+                                  "wrap": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "In Code Review since May 13 — 21 days, the longest-stalled active ticket. Anicia flagged it on May 15. Yesterday’s standup confirmed Irving is actively addressing PR quality comments and fixing a QA integration test that requires a successful build before the PR build can rerun. Code is being actively worked; what’s missing is reviewer approval. Needs a reviewer to act today.",
+                          "wrap": true,
+                          "spacing": "Small",
+                          "isSubtle": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira, Fathom",
+                          "size": "Small",
+                          "isSubtle": true,
+                          "spacing": "Small"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "spacing": "Small",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3806",
+                                  "color": "Accent",
+                                  "weight": "Bolder"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Voyage Trips - Trip Stop Icons not Displayed  ·  IN PROGRESS  ·  0d  ·  Highest",
+                                  "wrap": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Active development today on this Highest priority Voyage Trips bug. Fresh activity suggests a PR submission is imminent. No blockers.",
+                          "wrap": true,
+                          "spacing": "Small",
+                          "isSubtle": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira",
+                          "size": "Small",
+                          "isSubtle": true,
+                          "spacing": "Small"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "spacing": "Small",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3821",
+                                  "color": "Accent",
+                                  "weight": "Bolder"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "TripsGrid UI - Page change when Trip data selected  ·  READY FOR DEPLOYMENT  ·  0d  ·  Highest",
+                                  "wrap": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Moved to Ready For Deployment today. Code-complete with PR merged. Awaiting deployment alongside the ssbd-cloud release — no blockers.",
+                          "wrap": true,
+                          "spacing": "Small",
+                          "isSubtle": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira",
+                          "size": "Small",
+                          "isSubtle": true,
+                          "spacing": "Small"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Action.ShowCard",
+                "title": "●  Gonzalo Curbelo  ·  1 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3888",
+                                  "color": "Accent",
+                                  "weight": "Bolder"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Extend POST/GET thresholdTemplates for cluster fields  ·  IN PROGRESS  ·  7d in status  ⚠",
+                                  "wrap": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "In Progress since May 28 — 7 days. Yesterday’s standup confirmed AM-3888 was unblocked via ssbd-services as a tech debt workaround, with a PR expected that day. Jira still shows In Progress — if the PR was submitted to Bitbucket, the ticket needs to be moved to Code Review. Action: Gonzalo to confirm PR status and update Jira today.",
+                          "wrap": true,
+                          "spacing": "Small",
+                          "isSubtle": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira, Fathom",
+                          "size": "Small",
+                          "isSubtle": true,
+                          "spacing": "Small"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Action.ShowCard",
+                "title": "Sean Brown  ·  1 active",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "AM-3935",
+                                  "color": "Accent",
+                                  "weight": "Bolder"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Make Incident.DeviceId nullable  ·  READY FOR DEPLOYMENT  ·  0d",
+                                  "wrap": true
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sean confirmed the PR was ready to merge in yesterday’s standup after addressing all feedback and pipeline issues. Now shows Ready For Deployment — PR has been merged. Awaiting deployment with no blockers.",
+                          "wrap": true,
+                          "spacing": "Small",
+                          "isSubtle": true
+                        },
+                        {
+                          "type": "TextBlock",
+                          "text": "Sources: Jira, Fathom",
+                          "size": "Small",
+                          "isSubtle": true,
+                          "spacing": "Small"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "Action.ShowCard",
+            "title": "🚩  Flagged  ·  3",
+            "card": {
+              "type": "AdaptiveCard",
+              "body": [
+                {
+                  "type": "TextBlock",
+                  "text": "FLAGGED TICKETS",
+                  "weight": "Bolder",
+                  "size": "Small",
+                  "color": "Accent"
+                },
+                {
+                  "type": "Container",
+                  "style": "default",
+                  "spacing": "Small",
+                  "items": [
+                    {
+                      "type": "TextBlock",
+                      "text": "●  Warning  ·  AM-3818  ·  Implement GET notification recipients",
+                      "weight": "Bolder",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "IN CODE REVIEW  ·  21 days (since May 13)  ·  Sprint 31 carry-over. Flagged by Anicia May 15. Irving actively working on PR comments per standup but no reviewer approval.\nAssignee: Irving Santiago",
+                      "wrap": true,
+                      "spacing": "None",
+                      "isSubtle": true
+                    }
+                  ]
+                },
+                {
+                  "type": "Container",
+                  "style": "default",
+                  "spacing": "Small",
+                  "items": [
+                    {
+                      "type": "TextBlock",
+                      "text": "●  Warning  ·  AM-3817  ·  Implement GET tags",
+                      "weight": "Bolder",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "IN CODE REVIEW  ·  16 days (since May 19)  ·  Sprint 31 carry-over. No Jira activity since May 5. Not mentioned in standup. Review appears stalled.\nAssignee: Balakrishnan Somasundaram",
+                      "wrap": true,
+                      "spacing": "None",
+                      "isSubtle": true
+                    }
+                  ]
+                },
+                {
+                  "type": "Container",
+                  "style": "default",
+                  "spacing": "Small",
+                  "items": [
+                    {
+                      "type": "TextBlock",
+                      "text": "●  Warning  ·  AM-3888  ·  Extend thresholdTemplates for cluster fields",
+                      "weight": "Bolder",
+                      "wrap": true
+                    },
+                    {
+                      "type": "TextBlock",
+                      "text": "IN PROGRESS  ·  7 days in status (since May 28)  ·  PR committed verbally June 3, Jira not updated to Code Review.\nAssignee: Gonzalo Curbelo",
+                      "wrap": true,
+                      "spacing": "None",
+                      "isSubtle": true
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "Action.ShowCard",
+            "title": "✓  Completed This Sprint  ·  40",
+            "card": {
+              "type": "AdaptiveCard",
+              "body": [
+                {
+                  "type": "TextBlock",
+                  "text": "Done · 23",
+                  "weight": "Bolder",
+                  "size": "Small"
+                },
+                {
+                  "type": "FactSet",
+                  "facts": [
+                    {
+                      "title": "AM-3959",
+                      "value": "Zone map highlight / radius slider  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3953",
+                      "value": "NIST Backfill: Rework Calibration Due Date Logic  ·  Scott Null"
+                    },
+                    {
+                      "title": "AM-3653",
+                      "value": "NIST Backfill: Dry-Run Validation & Live Execution  ·  Scott Null"
+                    },
+                    {
+                      "title": "AM-3932",
+                      "value": "NIST Backfill: Allow Blank Model/SKU  ·  Scott Null"
+                    },
+                    {
+                      "title": "AM-3701",
+                      "value": "Voyage Trips - Map popup Cellular/GPS signal  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3885",
+                      "value": "Incident schema modification  ·  Ace Gayhart"
+                    },
+                    {
+                      "title": "AM-3886",
+                      "value": "Add ClusterAlarmMember table  ·  Ace Gayhart"
+                    },
+                    {
+                      "title": "AM-3866",
+                      "value": "Trips tab spinner issue  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3836",
+                      "value": "Trip Stop Labels Inconsistent  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3809",
+                      "value": "Voyage Trips - TripsGrid Data assignment  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3800",
+                      "value": "Voyage Trips - Remove ALL Test Data  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3750",
+                      "value": "Temperatures CSV double conversion  ·  Sean Brown"
+                    },
+                    {
+                      "title": "AM-3708",
+                      "value": "Voyage Trips - Search & Filter UI separation  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3880",
+                      "value": "Exported rows mismatch  ·  Sean Brown"
+                    },
+                    {
+                      "title": "AM-3872",
+                      "value": "NIST Certificate Download Issue  ·  Gonzalo Curbelo"
+                    },
+                    {
+                      "title": "AM-3887",
+                      "value": "Data warehouse coordination  ·  Ace Gayhart"
+                    },
+                    {
+                      "title": "AM-3936",
+                      "value": "HDL Calibration/Certification Correction  ·  Bala Somasundaram"
+                    },
+                    {
+                      "title": "AM-3849",
+                      "value": "PostgreSQL upgrade voyage-zonedb-qa  ·  Philip Caviness"
+                    },
+                    {
+                      "title": "AM-3581",
+                      "value": "Audit logging infrastructure  ·  Gonzalo Curbelo"
+                    },
+                    {
+                      "title": "AM-3850",
+                      "value": "PostgreSQL upgrade voyage-zonedb prod  ·  Philip Caviness"
+                    },
+                    {
+                      "title": "AM-3881",
+                      "value": "AssetsAPI CLAUDE.md update  ·  Ace Gayhart"
+                    },
+                    {
+                      "title": "AM-3884",
+                      "value": "ThresholdType seed row setup  ·  Ace Gayhart"
+                    },
+                    {
+                      "title": "AM-2989",
+                      "value": "Create Feature Flag for Cluster Alarms  ·  Ace Gayhart"
+                    }
+                  ]
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Closed · 16  (Voyage Trips v4.72.0 + housekeeping)",
+                  "weight": "Bolder",
+                  "size": "Small",
+                  "spacing": "Medium"
+                },
+                {
+                  "type": "FactSet",
+                  "facts": [
+                    {
+                      "title": "AM-3803",
+                      "value": "Search - Switching from parent Location breaks component  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3801",
+                      "value": "TripsGrid displays duplicate rows  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3793",
+                      "value": "Additional Positions legend checkbox disabled  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3788",
+                      "value": "Clearing Date Filter via X Icon  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3796",
+                      "value": "Random Data stored in Trips Table  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3794",
+                      "value": "Last Temperature column blank  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3789",
+                      "value": "Disable Date/Time selector  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3790",
+                      "value": "TRIP column empty when searching by Asset Name  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3810",
+                      "value": "Unexpected icon rendering in Temp filter  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3802",
+                      "value": "Column sort controls non-functional  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3804",
+                      "value": "Filter button does not filter results  ·  Jenni Whitman"
+                    },
+                    {
+                      "title": "AM-3700",
+                      "value": "Asset API metadata 500 error  ·  Esteban Gatjens"
+                    },
+                    {
+                      "title": "AM-3685",
+                      "value": "Alarm Event Stream Unification  ·  Ace Gayhart"
+                    },
+                    {
+                      "title": "AM-3869",
+                      "value": "CVS - Front Store Removal  ·  Ace Gayhart"
+                    },
+                    {
+                      "title": "AM-3934",
+                      "value": "Delete obsolete test groups  ·  Ace Gayhart"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
