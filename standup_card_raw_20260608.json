@@ -1,0 +1,1643 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "body": [
+    {
+      "type": "Container",
+      "style": "emphasis",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Asset Monitoring \u00b7 Daily Standup",
+          "wrap": true,
+          "size": "Large",
+          "weight": "Bolder"
+        },
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "\ud83d\udcc5 **June 8, 2026**",
+                  "wrap": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "9:27 AM ET",
+                  "wrap": true,
+                  "isSubtle": true
+                }
+              ]
+            }
+          ],
+          "spacing": "None"
+        },
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "auto",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "**AM Sprint 33** (active sprint)",
+                  "wrap": true,
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Asset Monitoring",
+                  "wrap": true,
+                  "isSubtle": true
+                }
+              ]
+            }
+          ],
+          "spacing": "None"
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "SPRINT SUMMARY",
+      "wrap": true,
+      "weight": "Bolder",
+      "color": "Accent",
+      "spacing": "Medium"
+    },
+    {
+      "type": "ColumnSet",
+      "columns": [
+        {
+          "type": "Column",
+          "width": "auto",
+          "items": [
+            {
+              "type": "Container",
+              "style": "default",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "25",
+                  "wrap": false,
+                  "size": "ExtraLarge",
+                  "weight": "Bolder"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Total",
+                  "wrap": true,
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "auto",
+          "items": [
+            {
+              "type": "Container",
+              "style": "good",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "0%",
+                  "wrap": false,
+                  "size": "ExtraLarge",
+                  "weight": "Bolder",
+                  "color": "Good"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Burndown \u00b7 Day 1",
+                  "wrap": true,
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "auto",
+          "items": [
+            {
+              "type": "Container",
+              "style": "attention",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "10",
+                  "wrap": false,
+                  "size": "ExtraLarge",
+                  "weight": "Bolder",
+                  "color": "Attention"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Flagged",
+                  "wrap": true,
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "auto",
+          "items": [
+            {
+              "type": "Container",
+              "style": "good",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Yes \u2713",
+                  "wrap": false,
+                  "size": "ExtraLarge",
+                  "weight": "Bolder",
+                  "color": "Good"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "On Track",
+                  "wrap": true,
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "INSIGHTS \u00b7 5",
+      "wrap": true,
+      "weight": "Bolder",
+      "color": "Accent",
+      "spacing": "Medium"
+    },
+    {
+      "type": "Container",
+      "style": "warning",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "**AM-3935 Must Ship Today**",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "Sean committed in Friday's standup to release SSBD Services today. In RFD 5d; Orlando approved June 3. No release vehicle identified \u2014 action needed before EOD. [Fathom]",
+          "wrap": true,
+          "isSubtle": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "AM-3935",
+          "wrap": true,
+          "size": "Small",
+          "color": "Accent",
+          "spacing": "None"
+        }
+      ],
+      "spacing": "Small"
+    },
+    {
+      "type": "Container",
+      "style": "warning",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "**AM-3821 Test Plan Missing \u2014 5d Stale**",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "Sara flagged missing test plan June 2 and June 3. Irving has not responded. Cannot release until test plan and TestRail cases are linked.",
+          "wrap": true,
+          "isSubtle": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "AM-3821",
+          "wrap": true,
+          "size": "Small",
+          "color": "Accent",
+          "spacing": "None"
+        }
+      ],
+      "spacing": "Small"
+    },
+    {
+      "type": "Container",
+      "style": "warning",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "**AM-3571 & AM-3572 Stuck in Test**",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "Philip is waiting on Prem to explain a QA integration test failure \u2014 verbal blocker from Friday standup not yet in Jira. RLM-858 (release vehicle for both) remains unassigned. [Fathom]",
+          "wrap": true,
+          "isSubtle": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "AM-3571 \u00b7 AM-3572",
+          "wrap": true,
+          "size": "Small",
+          "color": "Accent",
+          "spacing": "None"
+        }
+      ],
+      "spacing": "Small"
+    },
+    {
+      "type": "Container",
+      "style": "warning",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "**Cluster Alarms Code Review Stalling**",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "4 PRs open (AM-3890/91/92/93). AM-3890 at 4d \u2014 over the 2d threshold. AM-3892 blocks 5 downstream tickets. Gonzalo's AM-3888 must merge first.",
+          "wrap": true,
+          "isSubtle": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "AM-3888 \u00b7 AM-3890 \u00b7 AM-3892",
+          "wrap": true,
+          "size": "Small",
+          "color": "Accent",
+          "spacing": "None"
+        }
+      ],
+      "spacing": "Small"
+    },
+    {
+      "type": "Container",
+      "style": "accent",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "**3 Unassigned Tickets \u2014 AM-3792 Highest Priority**",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "AM-3792 (Voyage Trips path rendering investigation, Highest priority) is 7d unassigned. AM-3896 and AM-3898 also lack owners.",
+          "wrap": true,
+          "isSubtle": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "AM-3792 \u00b7 AM-3896 \u00b7 AM-3898",
+          "wrap": true,
+          "size": "Small",
+          "color": "Accent",
+          "spacing": "None"
+        }
+      ],
+      "spacing": "Small"
+    },
+    {
+      "type": "TextBlock",
+      "text": "TEAM UPDATES \u00b7 9 members",
+      "wrap": true,
+      "weight": "Bolder",
+      "color": "Accent",
+      "spacing": "Medium"
+    },
+    {
+      "type": "ActionSet",
+      "actions": [
+        {
+          "type": "Action.ShowCard",
+          "title": "Gayhart, Ace  \u2014  8 active",
+          "card": {
+            "type": "AdaptiveCard",
+            "body": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3889** \u00b7 *Add cluster detection module to DHC*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Ready For Deployment \u00b7 4d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "In RFD 4d with no activity. Blocks AM-3890. Core DHC runtime that must ship before template loader can proceed.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3890** \u00b7 *Cluster template loader on DHC tick*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN CODE REVIEW \u00b7 4d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "4d stale \u2014 over orange threshold. Blocked by AM-3888 (Gonzalo) and AM-2989 (external). Blocks AM-3891/92/93.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3891** \u00b7 *Alarm state query for cluster evaluation*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN CODE REVIEW \u00b7 3d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Ace updated A/C June 5 (detection window on alarm trigger time). Blocked by AM-3890 & AM-2989. Blocks AM-3892/94.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3892** \u00b7 *Cluster detection and incident creation*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN CODE REVIEW \u00b7 3d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Critical path: blocks 5 downstream tickets. Blocked by AM-3891 and AM-3890.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3893** \u00b7 *Membership window and new-member tracking*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN CODE REVIEW \u00b7 2d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "2d in review. Blocked by AM-3892 and AM-3890. No comments yet.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3894 (Closure logic), AM-3895 (SNAPI delivery), AM-3897 (E2E) \u2014 all Selected for Development, waiting on upstream code reviews to clear.",
+                "wrap": true,
+                "size": "Small",
+                "isSubtle": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "Action.ShowCard",
+          "title": "Caviness, Philip  \u2014  4 active",
+          "card": {
+            "type": "AdaptiveCard",
+            "body": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3572** \u00b7 *PUT /thresholdTemplates/{id}/tags*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN TEST \u00b7 4d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Waiting on Prem (QA integration test failure) \u2014 verbal blocker from Friday standup, not yet in Jira. RLM-858 unassigned. [Fathom]",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira \u00b7 Fathom",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3571** \u00b7 *PUT /thresholdTemplates/{id}/notificationRecipient\u2026*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN TEST \u00b7 3d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Same Prem blocker as AM-3572. Previously blocked by DEVOPS-2712 (resolved). Target: RLM-858 (unassigned). [Fathom]",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira \u00b7 Fathom",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3965** \u00b7 *Spike: ColdFusion Update 12\u219219*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "In Progress \u00b7 3d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Philip linked the Confluence checklist page June 5. In Progress 3d, no update since Friday.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3949** \u00b7 *SP360 Critical: Microsoft Edge Vulnerabilities*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Selected for Development \u00b7 4d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Due June 21 (13d). Target updated June 4 to v148.0.3967.96. Philip hasn't started \u2014 clearing AM-3571/72 testing first.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ]
+          }
+        },
+        {
+          "type": "Action.ShowCard",
+          "title": "Brown, Sean  \u2014  2 active",
+          "card": {
+            "type": "AdaptiveCard",
+            "body": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3935** \u00b7 *Make Incident.DeviceId nullable (cluster)*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Ready For Deployment \u00b7 4d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Orlando approved June 3. Sean verbally committed to release today (Monday) per Friday standup. In RFD 5d. Action: identify release vehicle and schedule. [Fathom]",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira \u00b7 Fathom",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-2470** \u00b7 *Battery % mismatch card view vs asset page*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "In Progress \u00b7 3d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "564-day bug. Sean identified fix and made code changes Friday \u2014 'should be moving along shortly.' Expect a PR this week. [Fathom]",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira \u00b7 Fathom",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ]
+          }
+        },
+        {
+          "type": "Action.ShowCard",
+          "title": "Somasundaram, Balakrishnan  \u2014  2 active",
+          "card": {
+            "type": "AdaptiveCard",
+            "body": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3817** \u00b7 *GET /thresholdTemplates/{id}/tags*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN CODE REVIEW \u00b7 0d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Updated TODAY at 9:11 AM \u2014 Balakrishnan is actively working this. Consistent with Friday's standup commitment to test Assets API in QA/staging. Target: RLM-858 (unassigned). [Fathom]",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira \u00b7 Fathom",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3345** \u00b7 *Snyk Vulnerabilities: smartsense.live-display (C7|\u2026*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "In Progress \u00b7 3d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Highest priority, overdue (due Feb 12). Balakrishnan has approvals and plans QA/staging testing per Friday standup. No Jira update since June 5.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira \u00b7 Fathom",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ]
+          }
+        },
+        {
+          "type": "Action.ShowCard",
+          "title": "Null, Scott  \u2014  2 active",
+          "card": {
+            "type": "AdaptiveCard",
+            "body": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-2553** \u00b7 *[SSM] App shows 'No readings yet' for reporting se\u2026*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "In Progress \u00b7 4d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "502-day bug (Schnucks account). Last activity was a QA bot comment June 4 \u2014 no human update in 4d. Status check warranted.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3742** \u00b7 *Fix Cypress ZoneIconPopup tests*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Selected for Development \u00b7 4d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Cypress tech-debt, not yet started. No AC found (bot noted Not Applicable June 3). No Jira activity since June 4.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ]
+          }
+        },
+        {
+          "type": "Action.ShowCard",
+          "title": "Santiago, Irving  \u2014  2 active",
+          "card": {
+            "type": "AdaptiveCard",
+            "body": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3821** \u00b7 *TripsGrid UI \u2014 page navigation bug*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Ready For Deployment \u00b7 4d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sara flagged missing test plan June 2 AND June 3 ('Just calling attention to this comment ^^'). Irving has not responded in 5d. Cannot release without test plan update and TestRail cases.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3818** \u00b7 *GET /thresholdTemplates/{id}/notificationRecipient\u2026*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN CODE REVIEW \u00b7 4d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "4d stale \u2014 over the 2d code review threshold. DEVOPS-2712 blocker previously cleared. Target: RLM-858 (unassigned).",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ]
+          }
+        },
+        {
+          "type": "Action.ShowCard",
+          "title": "Whitman, Jenni  \u2014  1 active",
+          "card": {
+            "type": "AdaptiveCard",
+            "body": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3867** \u00b7 *Voyage Trips Icons \u2014 Render Letters Sequentially*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "In Progress \u00b7 3d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Charles Weldon approved the approach (single & double letters) in May. No Jira activity since June 5. Jenni is back to feature work after shipping two releases last week.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ]
+          }
+        },
+        {
+          "type": "Action.ShowCard",
+          "title": "Curbelo, Gonzalo  \u2014  1 active",
+          "card": {
+            "type": "AdaptiveCard",
+            "body": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3888** \u00b7 *Extend POST & GET /thresholdTemplates for cluster \u2026*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN CODE REVIEW \u00b7 3d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Gonzalo updated PR feedback Friday; one significant item remains before integration tests [Fathom]. In code review 3d. Blocks AM-3890, AM-3895, AM-3897 \u2014 critical for Cluster Alarms chain.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira \u00b7 Fathom",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ]
+          }
+        },
+        {
+          "type": "Action.ShowCard",
+          "title": "Unassigned  \u2014  3 tickets",
+          "card": {
+            "type": "AdaptiveCard",
+            "body": [
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3792** \u00b7 *[INVESTIGATE] Voyage Trips trip path lines not ren\u2026*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Selected for Development \u00b7 7d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Highest priority, 7d unassigned. Orlando found partial evidence May 14 (trips generate but disappear on second query). Investigation incomplete \u2014 needs owner today.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3896** \u00b7 *Basic cluster indicator on alarm/incident surface*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Selected for Development \u00b7 4d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Unassigned. Blocked by AM-3892 (IN CODE REVIEW). Will be available once core cluster detection PR clears.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              },
+              {
+                "type": "Container",
+                "style": "default",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3898** \u00b7 *Pre-release fixes & pilot rollout coordination*",
+                    "wrap": true,
+                    "color": "Accent"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Selected for Development \u00b7 7d",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Unassigned, no comments. Blocked by AM-3897. Part of Cluster Alarms Phase 1 pre-release.",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Sources: Jira",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ],
+                "spacing": "Small"
+              }
+            ]
+          }
+        }
+      ],
+      "spacing": "None"
+    },
+    {
+      "type": "Action.ShowCard",
+      "title": "\u25bc FLAGGED \u00b7 10",
+      "card": {
+        "type": "AdaptiveCard",
+        "body": [
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "\u25cf",
+                    "wrap": false,
+                    "color": "Attention"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3821** \u00b7 TripsGrid UI page nav",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Ready For Deployment \u00b7 4d \u00b7 Santiago, Irving",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Test plan missing \u2014 Sara flagged twice, no Irving response in 5d*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "\u25cf",
+                    "wrap": false,
+                    "color": "Attention"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3935** \u00b7 Make Incident.DeviceId nullable",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Ready For Deployment \u00b7 4d \u00b7 Brown, Sean",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Release committed for today per standup; no release vehicle*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "\u25cf",
+                    "wrap": false,
+                    "color": "Warning"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3889** \u00b7 Cluster detection module to DHC",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Ready For Deployment \u00b7 4d \u00b7 Gayhart, Ace",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*4d stale in RFD; blocking AM-3890*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "\u25cf",
+                    "wrap": false,
+                    "color": "Warning"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3818** \u00b7 GET /notificationRecipients",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN CODE REVIEW \u00b7 4d \u00b7 Santiago, Irving",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*4d stale \u2014 over 2d code review threshold*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "\u25cf",
+                    "wrap": false,
+                    "color": "Warning"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3890** \u00b7 Cluster template loader on DHC",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN CODE REVIEW \u00b7 4d \u00b7 Gayhart, Ace",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*4d stale; blocks AM-3891/92/93 cluster chain*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "\u25cf",
+                    "wrap": false,
+                    "color": "Warning"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3572** \u00b7 PUT /thresholdTemplates/tags",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN TEST \u00b7 4d \u00b7 Caviness, Philip",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Verbal blocker: waiting on Prem (QA test) [Fathom]*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "\u25cf",
+                    "wrap": false,
+                    "color": "Warning"
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3571** \u00b7 PUT /thresholdTemplates/notifRecipients",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "IN TEST \u00b7 3d \u00b7 Caviness, Philip",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Same Prem QA blocker as AM-3572 [Fathom]*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "\u2b1c",
+                    "wrap": false
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3792** \u00b7 Voyage Trips path lines investigation",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Selected for Dev \u00b7 7d \u00b7 Unassigned",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*Highest priority; 7d no activity; investigation incomplete*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "\u2b1c",
+                    "wrap": false
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3898** \u00b7 Pre-release fixes & pilot coordination",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Selected for Dev \u00b7 7d \u00b7 Unassigned",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*No owner; blocked by AM-3897*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ],
+            "spacing": "Small"
+          },
+          {
+            "type": "ColumnSet",
+            "columns": [
+              {
+                "type": "Column",
+                "width": "auto",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "\u2b1c",
+                    "wrap": false
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "width": "stretch",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3896** \u00b7 Basic cluster indicator",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Selected for Dev \u00b7 4d \u00b7 Unassigned",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "*No owner; blocked by AM-3892*",
+                    "wrap": true,
+                    "size": "Small",
+                    "isSubtle": true,
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ],
+            "spacing": "Small"
+          }
+        ]
+      }
+    }
+  ]
+}
