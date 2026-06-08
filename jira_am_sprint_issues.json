@@ -1,0 +1,1185 @@
+{
+  "total_issues": 25,
+  "sprint_name": "NOT AVAILABLE",
+  "sprint_note": "customfield_10020 (sprint) and changelog were not included in the JQL response fields. Sprint name cannot be determined from this payload.",
+  "issues": [
+    {
+      "key": "AM-3965",
+      "id": "202057",
+      "summary": "Spike: Document ColdFusion 2023 Update 12 \u2192 Update 19 Breaking Changes and Upgrade Plan",
+      "status": "In Progress",
+      "assignee_displayName": "Caviness, Philip",
+      "assignee_emailAddress": "pcavines@digi.com",
+      "priority": "Medium",
+      "issuetype": "Task",
+      "created": "2026-06-04T12:07:30.634-0400",
+      "updated": "2026-06-05T14:50:00.412-0400",
+      "duedate": null,
+      "labels": [
+        "no_test_case_need"
+      ],
+      "last_comment": {
+        "author": "Caviness, Philip",
+        "body_text": "Created confluence document at    which is a cumulative pre-update checklist to ensure the existing code will be compatible with Update 19.",
+        "created": "2026-06-05T14:50:00.412-0400"
+      },
+      "issuelinks": [],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3867",
+      "id": "198013",
+      "summary": "Voyage Trips Icons - Render Letters Sequentially (A\u2013Z, AA\u2013ZZ)",
+      "status": "In Progress",
+      "assignee_displayName": "Whitman, Jenni",
+      "assignee_emailAddress": "jwhitman@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-18T13:03:57.003-0400",
+      "updated": "2026-06-05T11:09:07.990-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": {
+        "author": "Weldon, Charles",
+        "body_text": "A lot of math, but ok. Let\u2019s stick with singel & double letters for now,",
+        "created": "2026-05-18T15:06:09.202-0400"
+      },
+      "issuelinks": [],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3345",
+      "id": "166345",
+      "summary": "Snyk Vulnerabilities Check Repo Name: smartsense.live-display,Severity[ C7|H22 as on 05/05/26]",
+      "status": "In Progress",
+      "assignee_displayName": "Balakrishnan Somasundaram",
+      "assignee_emailAddress": "bsomasun@digi.com",
+      "priority": "Highest",
+      "issuetype": "Task",
+      "created": "2026-01-12T22:50:33.315-0500",
+      "updated": "2026-06-05T10:50:34.381-0400",
+      "duedate": "2026-02-12",
+      "labels": [
+        "Snyk_Vulnerability",
+        "initial_test_plan_reviewed",
+        "qms-severity-reviewed",
+        "snyk",
+        "snyk-vuln-nonprod",
+        "tech-debt"
+      ],
+      "last_comment": {
+        "author": "Jagadeesha Durvigere Gurusiddappa",
+        "body_text": "Please look into vulnerability mentioned in the ticket",
+        "created": "2026-03-25T18:51:04.211-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-3828",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-2553",
+      "id": "127485",
+      "summary": "[ENREQ-4153][SSM] App shows \"No readings yet\" for sensors that are currently reporting on S4.",
+      "status": "In Progress",
+      "assignee_displayName": "Null, Scott",
+      "assignee_emailAddress": "snull@digi.com",
+      "priority": "High",
+      "issuetype": "Bug",
+      "created": "2025-01-22T10:39:13.849-0500",
+      "updated": "2026-06-04T16:08:22.012-0400",
+      "duedate": null,
+      "labels": [
+        "ENREQ",
+        "QA_RCA_Completed",
+        "SMS-Board",
+        "SarahW"
+      ],
+      "last_comment": {
+        "author": "QA RCA Coach",
+        "body_text": "\ud83d\udc4b Hi  , the description quality check flagged this ticket  RCA I have analyzed the ticket  AM-2553  ( ) and gathered the historical context from similar incidents. ENREQ / Problem Statement (Confirmed) What happened:  Multiple sensors for Schnucks (Account 8767) show \"No readings yet\" in the mobile app, even though they are actively reporting in S4 (Web). Where/When:  Replicated on iOS (v18.2.1) and SmartSense App (v1.46.0 & v1.47.0). Impact:  High priority; affects visibility for multiple critical assets (Meat Island, Seafood, Bakery, etc.). Detection:  Reported by the customer and verified by QA. Key Observation:  Clicking into the sensor details  does  show readings, but the high-level asset card/list view does not. Sub-Agent Findings: Similar Ticket Investigation & Gap Analysis \ud83d\udccb  SIMILAR TICKET INVESTIGATION & GAP ANALYSIS \ud83d\udd0d  SEARCH CRITERIA Source ENREQ:   ENREQ-4153 Keywords:  \"No readings yet\", sensor reporting, S4 dashboard, mobile app mismatch Feature Area:  Asset Monitoring / Mobile App Readings Error Type:  Data Mismatch / UI Display Error Platform:  Mobile Excluded from results:    and cloned tickets ( ) \ud83d\udcc2  SIMILAR OPEN TICKETS (1 found) AM-2020 : INVESTIGATE:  [SSM] Assets cards displaying \"No readings yet\" when there are actually current/recent readings Status:  Closed (Note: Marked as Done/Closed to be addressed in  ) Linked Dev Ticket:    \u2014 Selected for Development,  Epps, Anicia Key Context:  This ticket was specifically closed with the note that the investigation would continue under the current source ticket ( ). It confirms a long-standing issue where the mobile app fails to display readings that are visible on the web. \u26a0 Potential shared root cause  \u2014 still unresolved \ud83d\udcc1  SIMILAR CLOSED TICKETS (3 found) ENREQ-2683 : Several Assets showing \"No Readings Yet\" message for sensor readings, but Web showing normal readings Resolution:  Working as Designed Fix Description:  No code fix; believed to be specific to a department/account configuration at the time. Fix Quality:  \u26a0\ufe0f Temporary fix / workaround \u2014 The issue was closed as \"Working as Designed\" because it was no longer reproducible for that specific user, but the underlying systemic mismatch persists as evidenced by the current ENREQ. Test Coverage Gaps: No regression test for cross-account device movement impact on mobile readings. Lack of validation for specific department-level data propagation to mobile APIs. Recurrence Risk:  High AM-566 : [API Issue][NEXT][Bug] Asset cards showing \"No readings yet\" when there are actually current readings Resolution:  Closed (Resolved via DB update) Fix Description:  Identified a data misconfiguration where a device was assigned to one account in the DB while the asset was assigned to another. Fix Quality:  \u26a0\ufe0f Temporary fix / workaround \u2014 Addressed the symptom for specific devices via manual DB updates rather than fixing the API's handling of such mismatches or preventing the misconfiguration. Test Coverage Gaps: Missing automated check for AccountID consistency between Device and Asset tables. API does not gracefully handle or report \"Account Mismatch\" errors, defaulting to \"No readings\". Recurrence Risk:  High TOOLS-511 : [Install][Bug] Asset cards showing \"No readings yet\" when there are actually current readings Resolution:  Done Fix Description:  Manual update of Account ID in the database for asset  123422 . Fix Quality:  \u26a0\ufe0f Temporary fix / workaround \u2014 Similar to  , this was a manual data correction. Test Coverage Gaps: No validation in the  readings/recent/sensorPoints  endpoint to flag data integrity issues. Recurrence Risk:  High \ud83d\udcca  GAP ANALYSIS SUMMARY Test Coverage Gaps: Data Integrity Validation:  Lack of automated checks for AccountID consistency between Assets and Devices during provisioning/transfer. API Error Handling:  Mobile APIs ( readings/recent ) return empty sets instead of error codes when data misconfigurations (like account mismatches) occur. Cross-Platform Parity Tests:  No automated regression tests comparing Web  Assets  endpoint results vs. Mobile  Readings  endpoint results. Fix Quality Overview:  0 root cause fixes, 3 temporary/manual DB fixes, 0 inconclusive Overall Recurrence Risk:  High \u2014 This issue has recurred since early 2023 across multiple accounts (Schnucks, Meijer, Hershey Park). Previous resolutions have relied on manual database \"cleanup\" rather than systemic fixes. \ud83d\udca1  RECOMMENDATIONS \u2b50  Priority 1:  Implement a systemic fix in the Readings API to validate AccountID alignment between Assets and Devices, and surface a specific error/log when a mismatch is detected instead of returning \"No readings\". \u2b50  Priority 2:  Create an automated data integrity job to scan for and alert on \"Orphaned Devices\" or \"Account Mismatches\" where a Device's AccountID does not match its parent Asset's AccountID. New Test Case:  Add a regression test in the mobile automation suite that specifically moves a device between accounts and verifies reading visibility in the mobile UI. Process Improvement:  Update the device transfer/import tools (Bulk Processors) to enforce AccountID consistency at the time of assignment. Ready to begin the 5 Whys? With the historical context showing that this is likely a recurring data integrity or API validation issue (often related to AccountID mismatches), we can now start the drill-down. Why #1: Why does the mobile app show \"No readings yet\" for these sensors while the web (S4) shows them correctly? Continue the conversation using the ENREQ RCA Agent. It will already have all the comment context.",
+        "created": "2026-06-04T11:31:56.739-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Cloners",
+          "type_inward": "is cloned by",
+          "type_outward": "clones",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "ENREQ-4153"
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-2020",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "ENREQ-2683",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-2039",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-2470",
+      "id": "125421",
+      "summary": "[ENREQ-3785] Battery % on card view does not match asset page battery %",
+      "status": "In Progress",
+      "assignee_displayName": "Brown, Sean",
+      "assignee_emailAddress": "sbrown@digi.com",
+      "priority": "High",
+      "issuetype": "Bug",
+      "created": "2024-11-21T13:47:03.182-0500",
+      "updated": "2026-06-05T17:29:47.846-0400",
+      "duedate": null,
+      "labels": [
+        "ENREQ",
+        "QA_RCA_Completed",
+        "SarahW"
+      ],
+      "last_comment": {
+        "author": "QA RCA Coach",
+        "body_text": "\ud83d\udc4b Hi  , the description quality check flagged this ticket  RCA I have retrieved the details for  AM-2470 ( )  and completed the similar ticket investigation and gap analysis. ENREQ / Problem Statement (Confirmed) What happened:  On the Assets tab (Card View), the battery life for \"RX Cooler 1\" shows  0% , even though the actual sensor is at  100%  battery. Where/When:  Assets tab, Card View. Reported Nov 2024. Impact/Severity:  Severity 3 (Non-blocker). Affects customer Walgreens (Account 7033). Frequency/Volume:  Multiple assets at this site and others (e.g.,  ,  ) are showing the same behavior. Detection:  Reported by the customer/Tier 2 support. Current Hypothesis:  The Card View pulls the lowest battery percentage from all sensor points assigned to an asset. If an \"empty\" or \"phantom\" sensor point exists (no device assigned), the system reads this as 0% or null and displays 0% on the card. Subagent Findings: Similar Ticket Investigation & Gap Analysis \ud83d\udccb  SIMILAR TICKET INVESTIGATION & GAP ANALYSIS \ud83d\udd0d  SEARCH CRITERIA Source ENREQ:   ENREQ-3785 Keywords:  Battery mismatch, card view, asset page, 0% battery, empty sensorpoint Feature Area:  Asset Card View / Battery Monitoring Error Type:  Data mismatch / Incorrect calculation (0% displayed for empty sensorpoint) Platform:  Web Excluded from results:   ENREQ-3785  and cloned tickets ( AM-2470 ) \ud83d\udcc2  SIMILAR OPEN TICKETS (5 found) ENREQ-7080 : Merge Sensor Points Data Status:  Pending Linked Dev Ticket:  None found Key Context:  Walgreens location #09981 reporting the exact same behavior: asset card shows 0% battery due to an empty sensor line that cannot be deleted without data loss. \u26a0 Potential shared root cause  \u2014 still unresolved ENREQ-7074 : Remove Phantom Device/Asset(s) Status:  Pending Linked Dev Ticket:   AM-3332  \u2014 Backlog,  Epps, Anicia Key Context:  \"Phantom\" sensor points (duplicate device IDs/ports) causing 0% battery display in card format. \u26a0 Potential shared root cause  \u2014 still unresolved ENREQ-3714 : Remove Phantom Device/Asset(s) Status:  Pending Linked Dev Ticket:   AM-2665  \u2014 Backlog,  Epps, Anicia Key Context:  Another instance where an empty sensor line (phantom) causes the card view to show 0% while the asset page shows 100%. \u26a0 Potential shared root cause  \u2014 still unresolved AM-2474 : AM-2470 / ENREQ-3785 - Where is the battery percentage pulling from? Status:  Backlog Linked Dev Ticket:  N/A Key Context:  Investigation task specifically created to determine the backend logic for battery percentage in card view. \u26a0 Potential shared root cause  \u2014 still unresolved AM-3332 :   Remove Phantom Device/Asset Status:  Backlog Linked Dev Ticket:  N/A (This is the dev ticket for  ) Key Context:  Tracking the removal of phantom sensor points to fix the 0% battery display. \u26a0 Potential shared root cause  \u2014 still unresolved \ud83d\udcc1  SIMILAR CLOSED TICKETS (1 found) AM-3688 : CS Top ENREQs Cycle 5: Maintenance Resolution:  Done Fix Description:  This was an Epic intended to resolve several ENREQs, including  . However,   is currently \"In Progress\" and was not actually resolved by this Epic's completion. Fix Quality:  \u26a0\ufe0f Temporary fix / workaround \u2014 The Epic was closed as \"Done,\" but the child ticket   remains open and unresolved. Test Coverage Gaps: No verification that child tickets were actually completed before closing the parent Epic. Acceptance criteria for   were defined in the Epic but not validated. Recurrence Risk:  High \ud83d\udcca  GAP ANALYSIS SUMMARY Test Coverage Gaps: Lack of validation for \"empty sensorpoint\" scenarios in card view calculations. No regression testing for assets with multiple sensor points where one is unassigned/phantom. Disconnect between Epic closure and child ticket resolution. Fix Quality Overview:  0 root cause fixes, 1 temporary/incomplete, 4+ pending. Overall Recurrence Risk:  High \u2014 Multiple active ENREQs (7080, 7074, 3714) demonstrate this is a systemic issue affecting multiple high-touch customers (Walgreens). \ud83d\udca1  RECOMMENDATIONS \u2b50  Priority 1:  Update the card view battery calculation logic to ignore sensor points with no assigned device ID or \"null\" battery values, rather than defaulting to 0%. \u2b50  Priority 2:  Implement a \"Phantom Sensor\" cleanup utility or automated detection to prevent empty sensor lines from persisting when sensors are swapped. Strengthen E2E tests to include assets with \"mixed\" sensor states (active + empty/phantom). Ensure the investigation in  AM-2474  is completed to document the exact data source for card view metrics. Ready to begin the 5 Whys? We have strong evidence that this is a systemic issue involving how the Card View handles \"empty\" sensor points. Why #1: Why does the Card View show 0% battery for these assets when the active sensor is at 100%? Continue the conversation using the ENREQ RCA Agent. It will already have all the comment context.",
+        "created": "2026-06-03T13:45:28.995-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Cloners",
+          "type_inward": "is cloned by",
+          "type_outward": "clones",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "ENREQ-3785"
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-2510"
+        },
+        {
+          "type_name": "Problem/Incident",
+          "type_inward": "is caused by",
+          "type_outward": "causes",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "ENREQ-7080"
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3572",
+      "id": "177548",
+      "summary": "[AssetsAPI] Implement PUT /api/v1/thresholdTemplates/{thresholdTemplateId}/tags",
+      "status": "IN TEST",
+      "assignee_displayName": "Caviness, Philip",
+      "assignee_emailAddress": "pcavines@digi.com",
+      "priority": "High",
+      "issuetype": "Story",
+      "created": "2026-02-20T17:22:22.373-0500",
+      "updated": "2026-06-04T11:59:35.168-0400",
+      "duedate": null,
+      "labels": [
+        "initial_test_plan_reviewed"
+      ],
+      "last_comment": {
+        "author": "Caviness, Philip",
+        "body_text": "Moving back to in-progress since a new mocked assetapi service container needs to be created with the post and delete endpoints for tags based on    and   . This is needed to create system tags to test with during the integration test",
+        "created": "2026-05-28T11:38:11.073-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3573"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3575"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3614"
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3571",
+      "id": "177547",
+      "summary": "[AssetsAPI] Implement PUT /api/v1/thresholdTemplates/{thresholdTemplateId}/notificationRecipients",
+      "status": "IN TEST",
+      "assignee_displayName": "Caviness, Philip",
+      "assignee_emailAddress": "pcavines@digi.com",
+      "priority": "High",
+      "issuetype": "Story",
+      "created": "2026-02-20T17:22:08.630-0500",
+      "updated": "2026-06-05T15:20:01.335-0400",
+      "duedate": null,
+      "labels": [
+        "initial_test_plan_reviewed"
+      ],
+      "last_comment": {
+        "author": "Epps, Anicia",
+        "body_text": "Flag added  Blocked by  [DEVOPS-2712] Help Desk-Brown, Sean-smartsense.assetsapi iso environment in Jenkins - JIRA",
+        "created": "2026-05-15T10:31:21.907-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3573"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3575"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3614"
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3949",
+      "id": "200408",
+      "summary": "[SP360][Critical] Microsoft Edge Based on Chromium Prior to 148.0.3967.83 Multiple Vulnerabilities",
+      "status": "Selected for Development",
+      "assignee_displayName": "Caviness, Philip",
+      "assignee_emailAddress": "pcavines@digi.com",
+      "priority": "Highest",
+      "issuetype": "Task",
+      "created": "2026-05-28T04:20:15.281-0400",
+      "updated": "2026-06-04T08:21:12.730-0400",
+      "duedate": "2026-06-21",
+      "labels": [
+        "Qualys",
+        "SP360",
+        "production",
+        "sp360-prod"
+      ],
+      "last_comment": {
+        "author": "Dheeraj Kumar Yadav",
+        "body_text": "New SP360 vulnerability detected for Microsoft Edge (Chromium) prior to  148.0.3967.96  ( PSUP-6232 ). This supersedes the previous remediation target of  148.0.3967.83 . Host  bbpstxml002  remains affected and now requires upgrade to  148.0.3967.96 . Ticket-",
+        "created": "2026-06-04T08:20:37.385-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "PSUP-6132"
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "PSUP-6232",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3898",
+      "id": "198961",
+      "summary": "Pre-release fixes and pilot rollout coordination (Phase 1 scope)",
+      "status": "Selected for Development",
+      "assignee_displayName": null,
+      "assignee_emailAddress": null,
+      "priority": "Medium",
+      "issuetype": "Task",
+      "created": "2026-05-20T21:59:32.724-0400",
+      "updated": "2026-06-01T16:32:35.192-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": null,
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3897",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3897",
+      "id": "198960",
+      "summary": "E2E testing for detection slice + minimal indicator",
+      "status": "Selected for Development",
+      "assignee_displayName": "Gayhart, Ace",
+      "assignee_emailAddress": "agayhart@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-20T21:59:28.748-0400",
+      "updated": "2026-06-01T20:51:32.311-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": null,
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3888",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3892",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3896",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3898"
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3896",
+      "id": "198959",
+      "summary": "Basic cluster indicator on existing alarm/incident surface",
+      "status": "Selected for Development",
+      "assignee_displayName": null,
+      "assignee_emailAddress": null,
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-20T21:59:24.706-0400",
+      "updated": "2026-06-04T10:58:24.723-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": null,
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3892",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3897"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3903"
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3895",
+      "id": "198958",
+      "summary": "SNAPI delivery for cluster alarms",
+      "status": "Selected for Development",
+      "assignee_displayName": "Gayhart, Ace",
+      "assignee_emailAddress": "agayhart@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-20T21:59:20.601-0400",
+      "updated": "2026-06-01T20:51:35.326-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": {
+        "author": "Gayhart, Ace",
+        "body_text": "It isn\u2019t scheduled to be started until the next sprint. I\u2019m not expecting it to be pushed back further than that.",
+        "created": "2026-06-01T20:50:53.632-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3892",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3888",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3894",
+      "id": "198957",
+      "summary": "Closure logic and FR-16a",
+      "status": "Selected for Development",
+      "assignee_displayName": "Gayhart, Ace",
+      "assignee_emailAddress": "agayhart@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-20T21:59:16.751-0400",
+      "updated": "2026-06-01T20:51:34.561-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": null,
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3892",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3891",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3792",
+      "id": "195095",
+      "summary": "[INVESTIGATE] Voyage Trips - Trip path lines not rendering on map",
+      "status": "Selected for Development",
+      "assignee_displayName": null,
+      "assignee_emailAddress": null,
+      "priority": "Highest",
+      "issuetype": "Bug",
+      "created": "2026-04-23T13:54:34.359-0400",
+      "updated": "2026-06-01T16:36:09.520-0400",
+      "duedate": null,
+      "labels": [
+        "no_test_case_need"
+      ],
+      "last_comment": {
+        "author": "De La Mota, Orlando",
+        "body_text": "For the device mentioned above, 11222351901936527807, I do see trip lines generating within the past week. When performing a second query after resetting the filter and looking at the same time frame the trip lines reappear. Looking further for other examples, there may be something with generating trips with the 7 day span as I cannot find any other instances of trips beyond the 7th. It will be interesting to verify if the trip seen today for the 7th appears tomorrow.",
+        "created": "2026-05-14T11:04:19.107-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3793"
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3794"
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3795"
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3788"
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3789"
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3790"
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3791"
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-3796",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-3801",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-3802",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-3803",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-3804",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-3805",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-3806",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-3810",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3742",
+      "id": "191465",
+      "summary": "Fix Cypress ZoneIconPopup tests",
+      "status": "Selected for Development",
+      "assignee_displayName": "Null, Scott",
+      "assignee_emailAddress": "snull@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-04-09T11:55:12.756-0400",
+      "updated": "2026-06-04T12:25:25.109-0400",
+      "duedate": null,
+      "labels": [
+        "cypress-failures",
+        "tech-debt"
+      ],
+      "last_comment": {
+        "author": "AC Test Plan Creator",
+        "body_text": "No Acceptance Criteria (AC) were found in the ticket description, comments, or custom fields for  AM-3742 . Not Applicable",
+        "created": "2026-06-03T10:46:11.863-0400"
+      },
+      "issuelinks": [],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3893",
+      "id": "198956",
+      "summary": "Membership window and new-member tracking",
+      "status": "IN CODE REVIEW",
+      "assignee_displayName": "Gayhart, Ace",
+      "assignee_emailAddress": "agayhart@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-20T21:59:12.315-0400",
+      "updated": "2026-06-06T11:26:39.797-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": null,
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3892",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3890",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3892",
+      "id": "198955",
+      "summary": "Cluster detection and incident creation",
+      "status": "IN CODE REVIEW",
+      "assignee_displayName": "Gayhart, Ace",
+      "assignee_emailAddress": "agayhart@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-20T21:59:07.496-0400",
+      "updated": "2026-06-05T21:18:51.781-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": null,
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3891",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3886",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3893"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3894"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3895"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3896"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3897"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3890",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3891",
+      "id": "198954",
+      "summary": "Alarm state query for cluster evaluation",
+      "status": "IN CODE REVIEW",
+      "assignee_displayName": "Gayhart, Ace",
+      "assignee_emailAddress": "agayhart@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-20T21:59:02.952-0400",
+      "updated": "2026-06-05T20:20:00.296-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": {
+        "author": "Gayhart, Ace",
+        "body_text": "A/C updated during implementation.  The description and acceptance criteria were revised to match the implementation and the  Cluster Alarm v1 Functional Requirements . Key changes:\\n\\n*  Detection window is anchored on the alarm's trigger time, not  Incident.DateOpened . A single incident can aggregate multiple alarms firing at different times (e.g., two temperature templates at different thresholds), so an incident opened before the window can still have a qualifying alarm inside it. This matches FR-11 (\"distinct assets that  have triggered alarms within the configured time window \"). The query now joins the incident's  Alarm  rows and windows on  Alarm.DateTriggered .\\n*  \"In alarm\" = Open or Acknowledged.  An acknowledged-but-unresolved alarm still counts, per FR-19 (an asset is only \"no longer in alarm\" once its alarms resolve / it enters maintenance / is deleted / moves out of scope \u2014 acknowledgement is not listed).\\n*  Counts distinct  assets  (FR-11), resolved from the incident via  SensorPointID \u2192 SensorPoint.AssetId \u2192 Asset .\\n* Added explicit A/C for the  scope expansion  half of the story (one scope per descendant group of the Cluster By type; fallback to the template's own group at/below that level), per FR-3 / Cluster By Scoping.\\n\\nThe  ThresholdTypeID NOT IN (99,100)  exclusion is still read directly off  Incident  (FR-13, no  ThresholdTemplate  join).",
+        "created": "2026-06-05T20:13:09.597-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3885",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3892"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3894"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-2989",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3890",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3890",
+      "id": "198953",
+      "summary": "Cluster template loader on DHC tick",
+      "status": "IN CODE REVIEW",
+      "assignee_displayName": "Gayhart, Ace",
+      "assignee_emailAddress": "agayhart@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-20T21:58:58.779-0400",
+      "updated": "2026-06-04T21:29:45.894-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": {
+        "author": "Gayhart, Ace",
+        "body_text": "Feature-flag gating struck \u2014 already delivered in AM-3889. Struck the  AllowClusterAlarms  clause in Context, AC #2, and the flag-gating unit-test line. Per-account gating ships in AM-3889:  ClusterDetectionService  groups loaded templates by account and skips any where  IsEnabledAsync(accountId, AllowClusterAlarms)  is false, and  ClusterDetectionServiceTests  covers it. AllowClusterAlarms  is a runtime feature flag (Feature Flags API), not a column on  Account  or  ThresholdTemplate , so it is intentionally not a predicate in the loader query \u2014 gating it in SQL would require a per-row API call. AC #1 (only active, non-paused, non-deleted templates) remains the criterion this story delivers.",
+        "created": "2026-06-04T21:24:55.130-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3889",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3888",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3893"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-2989",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3891"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3892"
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3888",
+      "id": "198951",
+      "summary": "Extend POST and GET /api/v1/thresholdTemplates for cluster fields",
+      "status": "IN CODE REVIEW",
+      "assignee_displayName": "Curbelo, Gonzalo",
+      "assignee_emailAddress": "gcurbelo@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-20T21:58:50.695-0400",
+      "updated": "2026-06-05T16:15:23.405-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": null,
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3884",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3890"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3895"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3897"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3907"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3909"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3910"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-2989",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": "AM-3958",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3818",
+      "id": "196002",
+      "summary": "[AssetsAPI] Implement GET /api/v1/thresholdTemplates/{thresholdTemplateId}/notificationRecipients",
+      "status": "IN CODE REVIEW",
+      "assignee_displayName": "Santiago, Irving",
+      "assignee_emailAddress": "isantiag@digi.com",
+      "priority": "High",
+      "issuetype": "Story",
+      "created": "2026-05-04T10:21:03.562-0400",
+      "updated": "2026-06-04T11:59:35.707-0400",
+      "duedate": null,
+      "labels": [
+        "initial_test_plan_reviewed"
+      ],
+      "last_comment": {
+        "author": "Epps, Anicia",
+        "body_text": "Flag added  Blocked by  [DEVOPS-2712] Help Desk-Brown, Sean-smartsense.assetsapi iso environment in Jenkins - JIRA",
+        "created": "2026-05-15T10:31:34.049-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3574"
+        },
+        {
+          "type_name": "Work item split",
+          "type_inward": "split from",
+          "type_outward": "split to",
+          "inwardIssue_key": "AM-3568",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3817",
+      "id": "196001",
+      "summary": "[AssetsAPI] Implement GET /api/v1/thresholdTemplates/{thresholdTemplateId}/tags",
+      "status": "IN CODE REVIEW",
+      "assignee_displayName": "Balakrishnan Somasundaram",
+      "assignee_emailAddress": "bsomasun@digi.com",
+      "priority": "High",
+      "issuetype": "Story",
+      "created": "2026-05-04T10:20:50.334-0400",
+      "updated": "2026-06-08T09:11:23.900-0400",
+      "duedate": null,
+      "labels": [
+        "initial_test_plan_reviewed"
+      ],
+      "last_comment": {
+        "author": "Caviness, Philip",
+        "body_text": "Refinement notes: Missing Business Context section.  Why does this endpoint matter? The \"split from\" link to AM-3568 and the \"blocks\" link to AM-3574 tell the story implicitly \u2014 AM-3574 (SSBDCloud: Replace Read Configured Alarm with Assets API) needs this tags endpoint to display threshold template tags in the UI. Stating this explicitly would add the \"why/who benefits\" context that differentiates 8 from 9. No Out of Scope section.  Minor, but explicitly stating \"pagination not included (intentional per Implementation Notes)\" and \"write/update operations handled in AM-3572\" prevents scope creep questions. No reference links.  The AIP standard is mentioned (\"AIP-aligned interface\", \"AIP-compliant error body\") but not linked. If there's an internal AIP documentation page, linking it would help reviewers verify compliance. Consider Expanding unit test scenarios to be specific:   Valid template with multiple tags returns all tags with correct fields Valid template with zero tags returns 200 with empty  tags  array System tag (e.g., Gateway) included with  systemTag: true User-defined tag included with  systemTag: false Missing/invalid JWT returns 401 with AIP error body Nonexistent  thresholdTemplateId  returns 404 Valid  thresholdTemplateId  caller has no access to returns 404 (not 403)",
+        "created": "2026-05-05T09:15:00.347-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Work item split",
+          "type_inward": "split from",
+          "type_outward": "split to",
+          "inwardIssue_key": "AM-3568",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3574"
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3935",
+      "id": "199582",
+      "summary": "Make Incident.DeviceId nullable in C# entity, model, and API ViewModels (cluster incident materialization)",
+      "status": "Ready For Deployment",
+      "assignee_displayName": "Brown, Sean",
+      "assignee_emailAddress": "sbrown@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-22T18:12:28.704-0400",
+      "updated": "2026-06-04T11:59:36.965-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": {
+        "author": "De La Mota, Orlando",
+        "body_text": "All set.",
+        "created": "2026-06-03T09:57:15.150-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Work item split",
+          "type_inward": "split from",
+          "type_outward": "split to",
+          "inwardIssue_key": "AM-3885",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3889",
+      "id": "198952",
+      "summary": "Add cluster detection module to DHC",
+      "status": "Ready For Deployment",
+      "assignee_displayName": "Gayhart, Ace",
+      "assignee_emailAddress": "agayhart@digi.com",
+      "priority": "Medium",
+      "issuetype": "Story",
+      "created": "2026-05-20T21:58:54.877-0400",
+      "updated": "2026-06-04T20:50:56.711-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": null,
+      "issuelinks": [
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3884",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-3887",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "AM-3890"
+        },
+        {
+          "type_name": "Blocks",
+          "type_inward": "is blocked by",
+          "type_outward": "blocks",
+          "inwardIssue_key": "AM-2989",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Work item split",
+          "type_inward": "split from",
+          "type_outward": "split to",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "PROD-4009"
+        },
+        {
+          "type_name": "Relates",
+          "type_inward": "relates to",
+          "type_outward": "relates to",
+          "inwardIssue_key": null,
+          "outwardIssue_key": "PSUP-6265"
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    },
+    {
+      "key": "AM-3821",
+      "id": "196167",
+      "summary": "Voyage Trips - TripsGrid UI - When Trip Point/Data is Selected, User Can Not Change Page to View Additional Data",
+      "status": "Ready For Deployment",
+      "assignee_displayName": "Santiago, Irving",
+      "assignee_emailAddress": "isantiag@digi.com",
+      "priority": "Highest",
+      "issuetype": "Bug",
+      "created": "2026-05-05T12:00:16.593-0400",
+      "updated": "2026-06-04T12:06:28.397-0400",
+      "duedate": null,
+      "labels": [],
+      "last_comment": {
+        "author": "Heffelfinger, Sara",
+        "body_text": "Just calling attention to this comment. ^^",
+        "created": "2026-06-03T16:22:28.511-0400"
+      },
+      "issuelinks": [
+        {
+          "type_name": "Discovery - Connected",
+          "type_inward": "is connected to",
+          "type_outward": "connects to",
+          "inwardIssue_key": "UX-335",
+          "outwardIssue_key": null
+        },
+        {
+          "type_name": "Discovery - Connected",
+          "type_inward": "is connected to",
+          "type_outward": "connects to",
+          "inwardIssue_key": "UX-336",
+          "outwardIssue_key": null
+        }
+      ],
+      "sprint_info": null,
+      "changelog_last_status_transition": null
+    }
+  ]
+}
