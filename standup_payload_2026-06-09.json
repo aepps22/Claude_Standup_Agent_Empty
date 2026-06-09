@@ -1,0 +1,1060 @@
+{
+  "type": "message",
+  "attachments": [
+    {
+      "contentType": "application/vnd.microsoft.card.adaptive",
+      "contentUrl": null,
+      "content": {
+        "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+        "type": "AdaptiveCard",
+        "version": "1.4",
+        "body": [
+          {
+            "type": "Container",
+            "style": "emphasis",
+            "items": [
+              {
+                "type": "ColumnSet",
+                "columns": [
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "**Asset Monitoring · Daily Standup**",
+                        "wrap": true,
+                        "size": "large",
+                        "weight": "bolder"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "June 9, 2026  ·  AM Sprint 33  ·  8:30 AM ET",
+                        "wrap": true,
+                        "subtle": true,
+                        "spacing": "none"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "spacing": "medium",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "SPRINT SUMMARY",
+                "wrap": true,
+                "weight": "bolder",
+                "size": "small",
+                "color": "accent",
+                "spacing": "none"
+              },
+              {
+                "type": "ColumnSet",
+                "spacing": "small",
+                "columns": [
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "25",
+                        "wrap": true,
+                        "weight": "bolder",
+                        "size": "extraLarge",
+                        "horizontalAlignment": "center"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Total Tickets",
+                        "wrap": true,
+                        "subtle": true,
+                        "size": "small",
+                        "horizontalAlignment": "center",
+                        "spacing": "none"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "0%",
+                        "wrap": true,
+                        "weight": "bolder",
+                        "size": "extraLarge",
+                        "horizontalAlignment": "center",
+                        "color": "attention"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Burndown ⚠",
+                        "wrap": true,
+                        "subtle": true,
+                        "size": "small",
+                        "horizontalAlignment": "center",
+                        "spacing": "none"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "3",
+                        "wrap": true,
+                        "weight": "bolder",
+                        "size": "extraLarge",
+                        "horizontalAlignment": "center",
+                        "color": "attention"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Flagged ⚠",
+                        "wrap": true,
+                        "subtle": true,
+                        "size": "small",
+                        "horizontalAlignment": "center",
+                        "spacing": "none"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "No",
+                        "wrap": true,
+                        "weight": "bolder",
+                        "size": "extraLarge",
+                        "horizontalAlignment": "center",
+                        "color": "attention"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "On Track ⚠",
+                        "wrap": true,
+                        "subtle": true,
+                        "size": "small",
+                        "horizontalAlignment": "center",
+                        "spacing": "none"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "TextBlock",
+                "text": "Day 2 of Sprint 33 · 0/25 complete · DHC v1.6.0 + SSBD-Svc 6.31.0 + SSBD-Cloud 4.74.0 releases in RFD — deploying today would push burndown to ~28%",
+                "wrap": true,
+                "subtle": true,
+                "size": "extraSmall",
+                "spacing": "small"
+              }
+            ]
+          },
+          {
+            "type": "TextBlock",
+            "text": "INSIGHTS  6",
+            "wrap": true,
+            "weight": "bolder",
+            "size": "small",
+            "color": "accent",
+            "spacing": "medium"
+          },
+          {
+            "type": "Container",
+            "style": "attention",
+            "spacing": "small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**AM-3888 (Code Review, 4d) is the sprint's critical path — blocks 6+ downstream tickets**",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "Gonzalo's integration test PR for AM-3888 has been in Code Review since June 5 with no confirmed approval. It blocks AM-3890→3891→3892→3893, AM-3895, and AM-3897→3898. Clearing this today is the team's highest-leverage action.",
+                "wrap": true,
+                "size": "small",
+                "subtle": true,
+                "spacing": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3888  ·  AM-3890  ·  AM-3892  ·  AM-3895  ·  AM-3897  ·  AM-3898",
+                "wrap": true,
+                "size": "extraSmall",
+                "color": "accent",
+                "spacing": "small"
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "attention",
+            "spacing": "small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**5 DeviceHealthCheck v1.6.0 tickets in RFD — release not yet confirmed deployed**",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3889–3893 are all Ready for Deployment for DHC v1.6.0. Releasing would complete 5 tickets and remove the 'blocked by AM-3892' constraint on AM-3894–3897. Has this release been triggered?",
+                "wrap": true,
+                "size": "small",
+                "subtle": true,
+                "spacing": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3889  ·  AM-3890  ·  AM-3891  ·  AM-3892  ·  AM-3893",
+                "wrap": true,
+                "size": "extraSmall",
+                "color": "accent",
+                "spacing": "small"
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "warning",
+            "spacing": "small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**SSBD-Services 6.31.0 deploy was targeted for today by Sean (June 8 standup commitment)**",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3935 is RFD for SSBD-Svc 6.31.0. Sean said 'today or tomorrow' in Monday's standup — today is that tomorrow. Confirming the deploy status should be Sean's first standup update.",
+                "wrap": true,
+                "size": "small",
+                "subtle": true,
+                "spacing": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3935  ·  AM-3821",
+                "wrap": true,
+                "size": "extraSmall",
+                "color": "accent",
+                "spacing": "small"
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "warning",
+            "spacing": "small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**DEVOPS-2712 Jenkins environment is stalling AM-3818 in Code Review (Irving Santiago)**",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3818 flagged on May 15 as blocked by DEVOPS-2712 (Jenkins AssetsAPI ISO environment, Sean as help-desk owner). Last update June 4, no status change. Resolution needed today.",
+                "wrap": true,
+                "size": "small",
+                "subtle": true,
+                "spacing": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3818",
+                "wrap": true,
+                "size": "extraSmall",
+                "color": "accent",
+                "spacing": "small"
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "accent",
+            "spacing": "small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**AM-3898 (pilot rollout coordination) is unassigned — needs an owner now**",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3898 has no assignee. It's currently gated by AM-3897, but an owner should be assigned today to ensure accountability for pilot coordination when blockers clear.",
+                "wrap": true,
+                "size": "small",
+                "subtle": true,
+                "spacing": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "AM-3898",
+                "wrap": true,
+                "size": "extraSmall",
+                "color": "accent",
+                "spacing": "small"
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "style": "accent",
+            "spacing": "small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Jenni flagged a potential bug in Emily's recent PR test functions — not yet in Jira**",
+                "wrap": true,
+                "size": "small"
+              },
+              {
+                "type": "TextBlock",
+                "text": "Jenni noted anomalous test function behavior in Emily's PRs during Monday's reviews. May be a test gap or real bug. Also: Jenni's airport-stop trip data finding should be posted to AM-3792.",
+                "wrap": true,
+                "size": "small",
+                "subtle": true,
+                "spacing": "small"
+              }
+            ]
+          },
+          {
+            "type": "TextBlock",
+            "text": "TEAM UPDATES  ·  Flagged Details",
+            "wrap": true,
+            "weight": "bolder",
+            "size": "small",
+            "color": "accent",
+            "spacing": "medium"
+          },
+          {
+            "type": "Container",
+            "style": "default",
+            "separator": true,
+            "spacing": "small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Curbelo, Gonzalo  ● Warning**  1 active",
+                "wrap": true
+              }
+            ],
+            "selectAction": {
+              "type": "Action.ShowCard",
+              "card": {
+                "type": "AdaptiveCard",
+                "body": [
+                  {
+                    "type": "Container",
+                    "style": "default",
+                    "spacing": "small",
+                    "separator": true,
+                    "items": [
+                      {
+                        "type": "ColumnSet",
+                        "columns": [
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "AM-3888",
+                                "wrap": false,
+                                "color": "accent",
+                                "weight": "bolder",
+                                "size": "small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "stretch",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "**Extend POST/GET /thresholdTemplates for cluster fields**",
+                                "wrap": true,
+                                "size": "small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "IN CODE REVIEW · 4d",
+                                "wrap": false,
+                                "subtle": true,
+                                "size": "small"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "5th PR (integration tests) opened June 5; tests need to pass in Docker/QA. Blocks AM-3890→3892→3895→3897→3898. 4 days with no confirmed approval — priority review needed today. [Fathom: Gonzalo committed to fixing tests for Docker QA setup]",
+                        "wrap": true,
+                        "size": "small",
+                        "spacing": "small"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "type": "Container",
+            "style": "default",
+            "separator": true,
+            "spacing": "small",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "**Santiago, Irving  ● Warning**  2 active",
+                "wrap": true
+              }
+            ],
+            "selectAction": {
+              "type": "Action.ShowCard",
+              "card": {
+                "type": "AdaptiveCard",
+                "body": [
+                  {
+                    "type": "Container",
+                    "style": "default",
+                    "spacing": "small",
+                    "separator": true,
+                    "items": [
+                      {
+                        "type": "ColumnSet",
+                        "columns": [
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "AM-3818",
+                                "wrap": false,
+                                "color": "accent",
+                                "weight": "bolder",
+                                "size": "small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "stretch",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "**GET /thresholdTemplates/{id}/notificationRecipients**",
+                                "wrap": true,
+                                "size": "small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "IN CODE REVIEW · ~est.",
+                                "wrap": false,
+                                "subtle": true,
+                                "size": "small"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "DEVOPS-2712 Jenkins environment blocker flagged May 15. Last Jira update June 4, no status change. Sean is help-desk owner for DEVOPS-2712 — needs resolution to unblock Code Review.",
+                        "wrap": true,
+                        "size": "small",
+                        "spacing": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Container",
+                    "style": "default",
+                    "spacing": "small",
+                    "separator": true,
+                    "items": [
+                      {
+                        "type": "ColumnSet",
+                        "columns": [
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "AM-3821",
+                                "wrap": false,
+                                "color": "accent",
+                                "weight": "bolder",
+                                "size": "small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "stretch",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "**Voyage TripsGrid — User Cannot Change Page When Trip Data Selected**",
+                                "wrap": true,
+                                "size": "small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "Ready For Deployment · ~est.",
+                                "wrap": false,
+                                "subtle": true,
+                                "size": "small"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Highest-priority bug fix in SSBD-Cloud 4.74.0 RFD. Sara called attention to a comment June 3 — check before standup. Waiting on SSBD-Cloud 4.74.0 release.",
+                        "wrap": true,
+                        "size": "small",
+                        "spacing": "small"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "type": "TextBlock",
+            "text": "All Other Members  (6 people · 19 tickets)",
+            "wrap": true,
+            "weight": "bolder",
+            "size": "small",
+            "spacing": "medium"
+          },
+          {
+            "type": "Table",
+            "columns": [
+              {
+                "width": 2
+              },
+              {
+                "width": 3
+              },
+              {
+                "width": 2
+              }
+            ],
+            "rows": [
+              {
+                "type": "TableRow",
+                "cells": [
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "**Person**",
+                        "wrap": true,
+                        "weight": "bolder",
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "**Tickets (Status)**",
+                        "wrap": true,
+                        "weight": "bolder",
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "**Key Signal**",
+                        "wrap": true,
+                        "weight": "bolder",
+                        "size": "small"
+                      }
+                    ]
+                  }
+                ],
+                "style": "emphasis"
+              },
+              {
+                "type": "TableRow",
+                "cells": [
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Gayhart, Ace",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "8 active: AM-3889–3893 RFD, AM-3894 Code Review, AM-3895/3897 Sel. Dev.",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "DHC v1.6.0 release pending; AM-3894 PR submitted June 8",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "TableRow",
+                "cells": [
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Brown, Sean",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "3 active: AM-2470 Code Review, AM-3896 In Progress, AM-3935 RFD",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "AM-3935 SSBD-Svc 6.31.0 deploy targeted today; AM-2470 VVV fix posted",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "TableRow",
+                "cells": [
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Whitman, Jenni",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "2 active: AM-3867 In Progress, AM-3792 In Progress (P1 bug)",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "AM-3867 PR expected today; AM-3792 airport-stop trip bug found, needs Jira update",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "TableRow",
+                "cells": [
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Caviness, Philip",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "4 active: AM-3571/3572 IN TEST, AM-3965 In Progress, AM-3949 Sel. Dev.",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "AM-3949 (Edge CVE, Highest) not started; AM-3571/3572 in test",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "TableRow",
+                "cells": [
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Null, Scott",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "2 active: AM-2553 In Progress, AM-3742 Sel. Dev.",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "AM-2553 duplicate SensorPointSensor root cause found June 8",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "TableRow",
+                "cells": [
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Somasundaram, Balakrishnan",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "2 active: AM-3817 RFD, AM-3345 In Progress",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "AM-3817 flew through Code Review→Test→RFD June 8; AM-3345 Snyk validation in progress",
+                        "wrap": true,
+                        "size": "small"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "spacing": "small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "FLAGGED  3",
+            "wrap": true,
+            "weight": "bolder",
+            "size": "small",
+            "color": "accent",
+            "spacing": "medium"
+          },
+          {
+            "type": "ActionSet",
+            "actions": [
+              {
+                "type": "Action.ShowCard",
+                "title": "Show Flagged Tickets (3)",
+                "card": {
+                  "type": "AdaptiveCard",
+                  "body": [
+                    {
+                      "type": "Container",
+                      "style": "warning",
+                      "spacing": "small",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "●",
+                                  "wrap": true,
+                                  "color": "warning",
+                                  "size": "medium"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**AM-3888**  Extend POST/GET /thresholdTemplates for cluster fields",
+                                  "wrap": true,
+                                  "size": "small"
+                                },
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN CODE REVIEW · 4d · Curbelo, Gonzalo",
+                                  "wrap": true,
+                                  "subtle": true,
+                                  "size": "extraSmall",
+                                  "spacing": "none"
+                                },
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Warning: 4+ days in Code Review; blocks entire cluster alarms chain (6+ tickets)",
+                                  "wrap": true,
+                                  "size": "extraSmall",
+                                  "spacing": "none"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Container",
+                      "style": "warning",
+                      "spacing": "small",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "●",
+                                  "wrap": true,
+                                  "color": "warning",
+                                  "size": "medium"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**AM-3818**  GET /thresholdTemplates/{id}/notificationRecipients",
+                                  "wrap": true,
+                                  "size": "small"
+                                },
+                                {
+                                  "type": "TextBlock",
+                                  "text": "IN CODE REVIEW · Santiago, Irving",
+                                  "wrap": true,
+                                  "subtle": true,
+                                  "size": "extraSmall",
+                                  "spacing": "none"
+                                },
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Warning: DEVOPS-2712 Jenkins blocker; no status movement since June 4",
+                                  "wrap": true,
+                                  "size": "extraSmall",
+                                  "spacing": "none"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Container",
+                      "style": "default",
+                      "spacing": "small",
+                      "items": [
+                        {
+                          "type": "ColumnSet",
+                          "columns": [
+                            {
+                              "type": "Column",
+                              "width": "auto",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "○",
+                                  "wrap": true,
+                                  "subtle": true,
+                                  "size": "medium"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Column",
+                              "width": "stretch",
+                              "items": [
+                                {
+                                  "type": "TextBlock",
+                                  "text": "**AM-3898**  Pre-release fixes and pilot rollout coordination (Phase 1)",
+                                  "wrap": true,
+                                  "size": "small"
+                                },
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Selected for Development · Unassigned",
+                                  "wrap": true,
+                                  "subtle": true,
+                                  "size": "extraSmall",
+                                  "spacing": "none"
+                                },
+                                {
+                                  "type": "TextBlock",
+                                  "text": "Unassigned · Blocked by AM-3897",
+                                  "wrap": true,
+                                  "size": "extraSmall",
+                                  "spacing": "none"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "TextBlock",
+            "text": "Sources: Jira live API · Fathom standup June 8, 2026 · Confluence AM Sprint 33  |  Microsoft 365 Teams data unavailable (auth required)",
+            "subtle": true,
+            "size": "extraSmall",
+            "spacing": "medium",
+            "separator": true,
+            "wrap": true
+          }
+        ],
+        "msteams": {
+          "width": "Full"
+        }
+      }
+    }
+  ]
+}
