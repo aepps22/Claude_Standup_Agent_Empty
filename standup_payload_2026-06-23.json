@@ -1,0 +1,1096 @@
+{
+  "type": "message",
+  "attachments": [
+    {
+      "contentType": "application/vnd.microsoft.card.adaptive",
+      "contentUrl": null,
+      "content": {
+        "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+        "type": "AdaptiveCard",
+        "version": "1.4",
+        "body": [
+          {
+            "type": "Container",
+            "style": "emphasis",
+            "bleed": true,
+            "items": [
+              {
+                "type": "ColumnSet",
+                "columns": [
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "Asset Monitoring \u2014 Daily Standup",
+                        "weight": "Bolder",
+                        "size": "Large"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "June 23, 2026  \u00b7  AM Sprint 34  \u00b7  Asset Monitoring  \u00b7  9:30 AM ET",
+                        "isSubtle": true,
+                        "spacing": "None",
+                        "wrap": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "spacing": "Medium",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "SPRINT SUMMARY",
+                "weight": "Bolder",
+                "size": "Small",
+                "color": "Accent"
+              },
+              {
+                "type": "ColumnSet",
+                "columns": [
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "39",
+                        "weight": "Bolder",
+                        "size": "ExtraLarge",
+                        "horizontalAlignment": "Center"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Total Tickets",
+                        "isSubtle": true,
+                        "size": "Small",
+                        "horizontalAlignment": "Center",
+                        "spacing": "None"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "31%",
+                        "weight": "Bolder",
+                        "size": "ExtraLarge",
+                        "horizontalAlignment": "Center",
+                        "color": "Warning"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Burndown",
+                        "isSubtle": true,
+                        "size": "Small",
+                        "horizontalAlignment": "Center",
+                        "spacing": "None"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "7",
+                        "weight": "Bolder",
+                        "size": "ExtraLarge",
+                        "horizontalAlignment": "Center",
+                        "color": "Attention"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Flagged",
+                        "isSubtle": true,
+                        "size": "Small",
+                        "horizontalAlignment": "Center",
+                        "spacing": "None"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Column",
+                    "width": "stretch",
+                    "items": [
+                      {
+                        "type": "TextBlock",
+                        "text": "No",
+                        "weight": "Bolder",
+                        "size": "ExtraLarge",
+                        "horizontalAlignment": "Center",
+                        "color": "Attention"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "On Track",
+                        "isSubtle": true,
+                        "size": "Small",
+                        "horizontalAlignment": "Center",
+                        "spacing": "None"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "spacing": "None",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "INSIGHTS  (4)",
+                "weight": "Bolder",
+                "size": "Small",
+                "color": "Accent",
+                "spacing": "Medium"
+              },
+              {
+                "type": "Container",
+                "style": "attention",
+                "spacing": "Small",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "12 tickets unstarted \u2014 sprint delivery at risk",
+                    "weight": "Bolder",
+                    "size": "Small",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "12 of 39 tickets remain in Selected for Development; 5 of those are unassigned. With 31% burndown and many tickets not yet picked up, the sprint is significantly behind.",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Tickets: AM-4004, AM-4005, AM-4008, AM-3901, AM-3769",
+                    "isSubtle": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "style": "warning",
+                "spacing": "Small",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "AM-3792 stale at 15 days In Progress with no visible code activity",
+                    "weight": "Bolder",
+                    "size": "Small",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Jenni Whitman's Voyage Trips investigation has been In Progress since June 8. Last Jira comment was May 14. Jenni mentioned having changes ready in yesterday's standup but no PR or Jira update has appeared yet.",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Tickets: AM-3792",
+                    "isSubtle": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "style": "warning",
+                "spacing": "Small",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "AM-3900 in code review blocks 4 cluster tickets",
+                    "weight": "Bolder",
+                    "size": "Small",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Gonzalo's cluster sub-resource endpoint entered review June 22. It directly blocks AM-3901 (unassigned), AM-3904 (Brown), and two other tickets. Fast review today preserves the cluster delivery chain.",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Tickets: AM-3900, AM-3901, AM-3904",
+                    "isSubtle": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "style": "accent",
+                "spacing": "Small",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "4 tickets in Ready For Deployment awaiting release",
+                    "weight": "Bolder",
+                    "size": "Small",
+                    "wrap": true
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "AM-3981 and AM-2553 (Scott Null), AM-3896 (Sean Brown), AM-2753 (Gonzalo Curbelo) are reviewed and ready. Deployment coordination needed to clear this queue.",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Tickets: AM-3981, AM-2553, AM-3896, AM-2753",
+                    "isSubtle": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "spacing": "None",
+            "items": [
+              {
+                "type": "TextBlock",
+                "text": "TEAM UPDATES  (2 flagged shown \u2014 8 members with no flags omitted)",
+                "weight": "Bolder",
+                "size": "Small",
+                "color": "Accent",
+                "spacing": "Medium"
+              },
+              {
+                "type": "ActionSet",
+                "spacing": "Small",
+                "actions": [
+                  {
+                    "type": "Action.ToggleVisibility",
+                    "title": "Santiago, Irving  2 active",
+                    "targetElements": [
+                      "p_irving"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "id": "p_irving",
+                "isVisible": false,
+                "spacing": "None",
+                "items": [
+                  {
+                    "type": "Container",
+                    "style": "default",
+                    "spacing": "Small",
+                    "separator": true,
+                    "items": [
+                      {
+                        "type": "ColumnSet",
+                        "spacing": "None",
+                        "columns": [
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "AM-3198",
+                                "weight": "Bolder",
+                                "color": "Accent",
+                                "size": "Small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "\u00b7",
+                                "isSubtle": true,
+                                "size": "Small",
+                                "spacing": "Small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "stretch",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "Snyk Vulnerabilities - smartsense.iq.inferencestream.processor [C1 H32]",
+                                "weight": "Bolder",
+                                "size": "Small",
+                                "wrap": true
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "FactSet",
+                        "spacing": "None",
+                        "facts": [
+                          {
+                            "title": "Status",
+                            "value": "In Progress"
+                          },
+                          {
+                            "title": "Days",
+                            "value": "5d"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Irving confirmed in yesterday's standup that local snakes fail on the final rerun \u2014 investigating incorrect package selection; a recent run also failed possibly due to a different input master branch. No Jira update since automated comment June 9; activity visible only in standup transcript.",
+                        "wrap": true,
+                        "size": "Small",
+                        "spacing": "Small"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Sources: Jira, Fathom",
+                        "wrap": true,
+                        "size": "Small",
+                        "isSubtle": true,
+                        "spacing": "None"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Container",
+                    "style": "default",
+                    "spacing": "Small",
+                    "separator": true,
+                    "items": [
+                      {
+                        "type": "ColumnSet",
+                        "spacing": "None",
+                        "columns": [
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "AM-3979",
+                                "weight": "Bolder",
+                                "color": "Accent",
+                                "size": "Small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "\u00b7",
+                                "isSubtle": true,
+                                "size": "Small",
+                                "spacing": "Small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "stretch",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "[ENREQ-8287] Remove Zendesk / Install Intercom Chat snippet for Pendo RC integration",
+                                "weight": "Bolder",
+                                "size": "Small",
+                                "wrap": true
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "FactSet",
+                        "spacing": "None",
+                        "facts": [
+                          {
+                            "title": "Status",
+                            "value": "Selected for Development"
+                          },
+                          {
+                            "title": "Days",
+                            "value": "\u2014"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Highest-priority ticket, not yet started. Updated today (June 23) with a notification lead-time discussion. Companion ticket AM-3980 was closed as a duplicate. Irving is currently focused on AM-3198 debugging.",
+                        "wrap": true,
+                        "size": "Small",
+                        "spacing": "Small"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Sources: Jira",
+                        "wrap": true,
+                        "size": "Small",
+                        "isSubtle": true,
+                        "spacing": "None"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "ActionSet",
+                "spacing": "Small",
+                "actions": [
+                  {
+                    "type": "Action.ToggleVisibility",
+                    "title": "Whitman, Jenni  2 active",
+                    "targetElements": [
+                      "p_jenni"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "id": "p_jenni",
+                "isVisible": false,
+                "spacing": "None",
+                "items": [
+                  {
+                    "type": "Container",
+                    "style": "default",
+                    "spacing": "Small",
+                    "separator": true,
+                    "items": [
+                      {
+                        "type": "ColumnSet",
+                        "spacing": "None",
+                        "columns": [
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "AM-3792",
+                                "weight": "Bolder",
+                                "color": "Accent",
+                                "size": "Small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "\u00b7",
+                                "isSubtle": true,
+                                "size": "Small",
+                                "spacing": "Small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "stretch",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "[INVESTIGATE] Voyage Trips - Trip path lines not rendering on map",
+                                "weight": "Bolder",
+                                "size": "Small",
+                                "wrap": true
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "FactSet",
+                        "spacing": "None",
+                        "facts": [
+                          {
+                            "title": "Status",
+                            "value": "In Progress"
+                          },
+                          {
+                            "title": "Days",
+                            "value": "15d"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "In Progress since June 8 with no Jira comment since May 14 (when Orlando confirmed one device generating trip lines). Jenni said in yesterday's standup she has changes ready \u2014 no PR or Jira update visible yet. Follow up on PR status today.",
+                        "wrap": true,
+                        "size": "Small",
+                        "spacing": "Small"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Sources: Jira, Fathom",
+                        "wrap": true,
+                        "size": "Small",
+                        "isSubtle": true,
+                        "spacing": "None"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Container",
+                    "style": "default",
+                    "spacing": "Small",
+                    "separator": true,
+                    "items": [
+                      {
+                        "type": "ColumnSet",
+                        "spacing": "None",
+                        "columns": [
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "AM-4000",
+                                "weight": "Bolder",
+                                "color": "Accent",
+                                "size": "Small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "auto",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "\u00b7",
+                                "isSubtle": true,
+                                "size": "Small",
+                                "spacing": "Small"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Column",
+                            "width": "stretch",
+                            "items": [
+                              {
+                                "type": "TextBlock",
+                                "text": "Voyage Trips - Device Movement not Detected",
+                                "weight": "Bolder",
+                                "size": "Small",
+                                "wrap": true
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "FactSet",
+                        "spacing": "None",
+                        "facts": [
+                          {
+                            "title": "Status",
+                            "value": "Selected for Development"
+                          },
+                          {
+                            "title": "Days",
+                            "value": "\u2014"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Highest-priority Voyage Trips ticket, not yet started. Logically follows AM-3792 investigation. Three related unassigned Voyage Trips bugs (AM-4004, AM-4005, AM-4008) also need owners.",
+                        "wrap": true,
+                        "size": "Small",
+                        "spacing": "Small"
+                      },
+                      {
+                        "type": "TextBlock",
+                        "text": "Sources: Jira",
+                        "wrap": true,
+                        "size": "Small",
+                        "isSubtle": true,
+                        "spacing": "None"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "spacing": "Medium",
+            "items": [
+              {
+                "type": "ActionSet",
+                "actions": [
+                  {
+                    "type": "Action.ToggleVisibility",
+                    "title": "\u25bc  FLAGGED  (7)",
+                    "targetElements": [
+                      "flagged_body"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "id": "flagged_body",
+                "isVisible": false,
+                "spacing": "None",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "\u25cf Warning \u2014 Orange (Stale)",
+                    "weight": "Bolder",
+                    "size": "Small",
+                    "color": "Warning",
+                    "spacing": "Small"
+                  },
+                  {
+                    "type": "ColumnSet",
+                    "spacing": "Small",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "\ud83d\udfe0",
+                            "size": "Small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**AM-3792** \u00b7 Voyage Trips - Trip path lines not rendering",
+                            "wrap": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "In Progress  \u00b7  15d  \u00b7  15d In Progress, last Jira comment 40d ago  \u00b7  Whitman, Jenni",
+                            "wrap": true,
+                            "isSubtle": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ColumnSet",
+                    "spacing": "Small",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "\ud83d\udfe0",
+                            "size": "Small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**AM-3198** \u00b7 Snyk Vulnerabilities - inferencestream.processor [C1 H32]",
+                            "wrap": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "In Progress  \u00b7  5d  \u00b7  5d In Progress, Jira silent since Jun 9  \u00b7  Santiago, Irving",
+                            "wrap": true,
+                            "isSubtle": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "\u25cf Unassigned",
+                    "weight": "Bolder",
+                    "size": "Small",
+                    "color": "Accent",
+                    "spacing": "Small"
+                  },
+                  {
+                    "type": "ColumnSet",
+                    "spacing": "Small",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "\u26aa",
+                            "size": "Small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**AM-4008** \u00b7 Voyage Trips - Selecting Table Row Shows Blue Circle",
+                            "wrap": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "Selected for Dev  \u00b7  \u2014  \u00b7  No assignee  \u00b7  Unassigned",
+                            "wrap": true,
+                            "isSubtle": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ColumnSet",
+                    "spacing": "Small",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "\u26aa",
+                            "size": "Small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**AM-4005** \u00b7 Voyage Trips - Clicking Destination Icon Highlights Wrong Row",
+                            "wrap": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "Selected for Dev  \u00b7  \u2014  \u00b7  No assignee  \u00b7  Unassigned",
+                            "wrap": true,
+                            "isSubtle": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ColumnSet",
+                    "spacing": "Small",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "\u26aa",
+                            "size": "Small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**AM-4004** \u00b7 Voyage Trips - Origin/Destination Icon does not Trigger Popup",
+                            "wrap": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "Selected for Dev  \u00b7  \u2014  \u00b7  No assignee  \u00b7  Unassigned",
+                            "wrap": true,
+                            "isSubtle": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ColumnSet",
+                    "spacing": "Small",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "\u26aa",
+                            "size": "Small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**AM-3901** \u00b7 Verify cluster incidents respect close-with-active-alarms",
+                            "wrap": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "Selected for Dev  \u00b7  \u2014  \u00b7  No assignee (downstream of AM-3900 in review)  \u00b7  Unassigned",
+                            "wrap": true,
+                            "isSubtle": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "ColumnSet",
+                    "spacing": "Small",
+                    "columns": [
+                      {
+                        "type": "Column",
+                        "width": "auto",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "\u26aa",
+                            "size": "Small"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "width": "stretch",
+                        "items": [
+                          {
+                            "type": "TextBlock",
+                            "text": "**AM-3769** \u00b7 Snyk Vulnerabilities - thresholdprocessor [C0 H8]",
+                            "wrap": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          },
+                          {
+                            "type": "TextBlock",
+                            "text": "Selected for Dev  \u00b7  \u2014  \u00b7  No assignee  \u00b7  Unassigned",
+                            "wrap": true,
+                            "isSubtle": true,
+                            "size": "Small",
+                            "spacing": "None"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "Container",
+            "spacing": "Medium",
+            "items": [
+              {
+                "type": "ActionSet",
+                "actions": [
+                  {
+                    "type": "Action.ToggleVisibility",
+                    "title": "\u25bc  COMPLETED THIS SPRINT  (12)",
+                    "targetElements": [
+                      "completed_body"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Container",
+                "id": "completed_body",
+                "isVisible": false,
+                "spacing": "None",
+                "items": [
+                  {
+                    "type": "TextBlock",
+                    "text": "Done (4)",
+                    "weight": "Bolder",
+                    "size": "Small",
+                    "color": "Good",
+                    "spacing": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-4028** \u00b7 Gayhart, Ace \u00b7 Create Feature Flag: Download Incident History",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3949** \u00b7 Caviness, Philip \u00b7 [SP360] Microsoft Edge Prior to 148.0.3967.83 Multiple Vulnerabilities",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3875** \u00b7 Gayhart, Ace \u00b7 Add Datadog anomaly alert on NIST API 4xx rate",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3194** \u00b7 Gayhart, Ace \u00b7 Spike: Investigate NIST API Request Failures Impacting SLO",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "Closed (8)",
+                    "weight": "Bolder",
+                    "size": "Small",
+                    "color": "Good",
+                    "spacing": "Small"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-4034** \u00b7 Gayhart, Ace \u00b7 Migrate smartsense.live-display to trunk-based development",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-4030** \u00b7 Gayhart, Ace \u00b7 Migrate smartsense.devicehealthcheck to trunk-based development",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3980** \u00b7 Epps, Anicia \u00b7 [ENREQ-8312] Install Intercom Chat snippet (closed as dup of AM-3979)",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3716** \u00b7 Unassigned \u00b7 Fix Cypress Test: Temperature filter reduces results",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3687** \u00b7 Unassigned \u00b7 Download Incident History Epic Planning",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-3132** \u00b7 Epps, Anicia \u00b7 [ENREQ-6575] Asset last readings CSV alarm status bug",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-2875** \u00b7 Epps, Anicia \u00b7 [ENREQ-5810] Investigate: High Temp Alarm Not Triggering",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  },
+                  {
+                    "type": "TextBlock",
+                    "text": "**AM-2647** \u00b7 Gayhart, Ace \u00b7 [ENREQ-4766] Unable To Delete Gateway Alarms",
+                    "wrap": true,
+                    "size": "Small",
+                    "spacing": "None"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
