@@ -1,0 +1,83 @@
+{
+  "type": "message",
+  "attachments": [
+    {
+      "contentType": "application/vnd.microsoft.card.adaptive",
+      "contentUrl": null,
+      "content": {
+        "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+        "type": "AdaptiveCard",
+        "version": "1.3",
+        "msteams": { "width": "Full" },
+        "body": [
+          {"type":"TextBlock","text":"Asset Monitoring  ·  Daily Standup","wrap":true,"weight":"Bolder","size":"Large","color":"Accent"},
+          {"type":"TextBlock","text":"June 24, 2026  ·  AM Sprint 34  ·  9:23 AM ET","wrap":true,"size":"Small","spacing":"None"},
+          {"type":"Container","separator":true,"spacing":"Medium","items":[]},
+          {"type":"TextBlock","text":"SPRINT SUMMARY","wrap":true,"weight":"Bolder","size":"Small"},
+          {"type":"ColumnSet","columns":[
+            {"type":"Column","width":"stretch","items":[{"type":"TextBlock","text":"39","wrap":true,"weight":"Bolder","size":"ExtraLarge","horizontalAlignment":"Center"},{"type":"TextBlock","text":"Tickets","wrap":true,"size":"Small","horizontalAlignment":"Center","spacing":"None"}]},
+            {"type":"Column","width":"stretch","items":[{"type":"TextBlock","text":"36%","wrap":true,"weight":"Bolder","size":"ExtraLarge","horizontalAlignment":"Center","color":"Attention"},{"type":"TextBlock","text":"Burndown ⚠","wrap":true,"size":"Small","horizontalAlignment":"Center","spacing":"None"}]},
+            {"type":"Column","width":"stretch","items":[{"type":"TextBlock","text":"8","wrap":true,"weight":"Bolder","size":"ExtraLarge","horizontalAlignment":"Center","color":"Warning"},{"type":"TextBlock","text":"Flagged ⚠","wrap":true,"size":"Small","horizontalAlignment":"Center","spacing":"None"}]},
+            {"type":"Column","width":"stretch","items":[{"type":"TextBlock","text":"NO","wrap":true,"weight":"Bolder","size":"ExtraLarge","horizontalAlignment":"Center","color":"Attention"},{"type":"TextBlock","text":"On Track","wrap":true,"size":"Small","horizontalAlignment":"Center","spacing":"None"}]}
+          ]},
+          {"type":"TextBlock","text":"Sprint ~89% elapsed (day 16/18) · only 14/39 tickets done · ~47 pp behind ideal burndown","wrap":true,"size":"Small","color":"Attention","spacing":"Small"},
+          {"type":"Container","separator":true,"spacing":"Medium","items":[]},
+          {"type":"TextBlock","text":"KEY INSIGHTS","wrap":true,"weight":"Bolder","size":"Small"},
+          {"type":"TextBlock","text":"🔴 **CRITICAL** — ssbd-cloud release blocked by Testim/Cypress test failures. Affects AM-2553, AM-3981, and Thursday's Intercom deployment. Sara investigating. [Fathom]","wrap":true,"color":"Attention"},
+          {"type":"TextBlock","text":"🟡 **WARNING** — AM-3902 newly blocked by AM-4038 (Cluster Alarms Epic, created Jun 23, owned by Ace Gayhart). Sean Brown cannot proceed. [Jira]","wrap":true,"color":"Warning"},
+          {"type":"TextBlock","text":"🟡 **WARNING** — AM-3792 (Jenni Whitman) In Progress 15 days, last comment 40 days ago. Draft PRs promised soon. [Jira, Fathom]","wrap":true,"color":"Warning"},
+          {"type":"TextBlock","text":"🟡 **WARNING** — AM-2553 (Scott Null) Ready For Deployment 12 days; blocked by ssbd-cloud Cypress failures. [Jira, Fathom]","wrap":true,"color":"Warning"},
+          {"type":"TextBlock","text":"🔵 **INFO** — Irving Santiago must submit Pendo SSAR today for Thursday Jun 26 Intercom deployment. [Fathom]","wrap":true},
+          {"type":"Container","separator":true,"spacing":"Medium","items":[]},
+          {"type":"ColumnSet","spacing":"None","columns":[{"type":"Column","width":"stretch","items":[{"type":"TextBlock","text":"TEAM UPDATES  (9 active)","wrap":true,"weight":"Bolder","size":"Small"}]},{"type":"Column","width":"auto","items":[{"type":"ActionSet","actions":[{"type":"Action.ToggleVisibility","title":"Show / Hide","targetElements":["teamContainer"]}]}]}]},
+          {"type":"Container","id":"teamContainer","isVisible":true,"items":[
+            {"type":"TextBlock","text":"**Scott Null** — 3 active","wrap":true,"spacing":"Medium"},
+            {"type":"TextBlock","text":"· **AM-4015** In Progress (1d)","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"· **AM-3981** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"· **AM-2553** Ready For Deployment (12d) — ⚠ stale deploy","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"**Irving Santiago** — 2 active","wrap":true,"spacing":"Medium"},
+            {"type":"TextBlock","text":"· **AM-3979** In Progress (0d)","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"· **AM-3198** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"**Sean Brown** — 2 active","wrap":true,"spacing":"Medium"},
+            {"type":"TextBlock","text":"· **AM-3902** In Progress (6d) — 🔴 BLOCKED by AM-4038","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"· **AM-3904** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"**Jenni Whitman** — 2 active","wrap":true,"spacing":"Medium"},
+            {"type":"TextBlock","text":"· **AM-3792** In Progress (15d) — ⚠ no comment 40d","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"· **AM-4000** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"**Gonzalo Curbelo** — 3 active","wrap":true,"spacing":"Medium"},
+            {"type":"TextBlock","text":"· **AM-3505** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"· **AM-3900** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"· **AM-2753** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"**Philip Caviness** — 2 active","wrap":true,"spacing":"Medium"},
+            {"type":"TextBlock","text":"· **AM-3434** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"· **AM-3738** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"**Bala Somasundaram** — 2 active","wrap":true,"spacing":"Medium"},
+            {"type":"TextBlock","text":"· **AM-3861** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"· **AM-3858** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"**Olivia Bernstein** — 2 active","wrap":true,"spacing":"Medium"},
+            {"type":"TextBlock","text":"· **AM-3974** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"· **AM-3970** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"**Anicia Epps** — 2 active · PTO Thu–Fri","wrap":true,"spacing":"Medium"},
+            {"type":"TextBlock","text":"· **AM-3898** In Progress","wrap":true,"size":"Small","spacing":"None"},
+            {"type":"TextBlock","text":"· **AM-3897** In Progress","wrap":true,"size":"Small","spacing":"None"}
+          ]},
+          {"type":"Container","separator":true,"spacing":"Medium","items":[]},
+          {"type":"ColumnSet","spacing":"None","columns":[{"type":"Column","width":"stretch","items":[{"type":"TextBlock","text":"FLAGGED  (8)","wrap":true,"weight":"Bolder","size":"Small","color":"Warning"}]},{"type":"Column","width":"auto","items":[{"type":"ActionSet","actions":[{"type":"Action.ToggleVisibility","title":"Show / Hide","targetElements":["flaggedContainer"]}]}]}]},
+          {"type":"Container","id":"flaggedContainer","isVisible":false,"items":[
+            {"type":"TextBlock","text":"**AM-3902** · In Progress 6d · Sean Brown — 🔴 Blocked by AM-4038","wrap":true,"size":"Small","spacing":"Small"},
+            {"type":"TextBlock","text":"**AM-3792** · In Progress 15d · Jenni Whitman — 🟡 Stale — no comment 40d","wrap":true,"size":"Small","spacing":"Small"},
+            {"type":"TextBlock","text":"**AM-2553** · Ready For Deployment 12d · Scott Null — 🟡 Stale in deployment","wrap":true,"size":"Small","spacing":"Small"},
+            {"type":"TextBlock","text":"**AM-4008** · Selected for Development 5d — Unassigned","wrap":true,"size":"Small","spacing":"Small"},
+            {"type":"TextBlock","text":"**AM-4005** · Selected for Development 5d — Unassigned","wrap":true,"size":"Small","spacing":"Small"},
+            {"type":"TextBlock","text":"**AM-4004** · Selected for Development 5d — Unassigned","wrap":true,"size":"Small","spacing":"Small"},
+            {"type":"TextBlock","text":"**AM-3901** · Selected for Development 5d — Unassigned","wrap":true,"size":"Small","spacing":"Small"},
+            {"type":"TextBlock","text":"**AM-3769** · Selected for Development — Unassigned","wrap":true,"size":"Small","spacing":"Small"}
+          ]},
+          {"type":"Container","separator":true,"spacing":"Medium","items":[]},
+          {"type":"ColumnSet","spacing":"None","columns":[{"type":"Column","width":"stretch","items":[{"type":"TextBlock","text":"COMPLETED THIS SPRINT  (14)","wrap":true,"weight":"Bolder","size":"Small","color":"Good"}]},{"type":"Column","width":"auto","items":[{"type":"ActionSet","actions":[{"type":"Action.ToggleVisibility","title":"Show / Hide","targetElements":["completedContainer"]}]}]}]},
+          {"type":"Container","id":"completedContainer","isVisible":false,"items":[{"type":"TextBlock","text":"AM-3988  ·  AM-3971  ·  AM-3960  ·  AM-3954  ·  AM-3944  ·  AM-3934  ·  AM-3926  ·  AM-3921  ·  AM-3918  ·  AM-3917  ·  AM-3908  ·  AM-3895  ·  AM-3888  ·  AM-3875","wrap":true,"size":"Small"}]}
+        ]
+      }
+    }
+  ]
+}
